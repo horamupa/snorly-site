@@ -24,6 +24,29 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snorly.app/"/>
   </url>
   <url>
+    <loc>https://snorly.app/blog/snoring-exercises/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snorly.app/blog/snoring-exercises/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://snorly.app/de/blog/uebungen-gegen-schnarchen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snorly.app/fr/blog/exercices-anti-ronflement/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://snorly.app/es/blog/ejercicios-para-el-ronquido/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://snorly.app/it/blog/esercizi-contro-il-russare/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://snorly.app/pt-br/blog/exercicios-para-ronco/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://snorly.app/ja/blog/snoring-exercises/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://snorly.app/nl/blog/oefeningen-tegen-snurken/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://snorly.app/pl/blog/cwiczenia-na-chrapanie/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://snorly.app/th/blog/snoring-exercises/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://snorly.app/ar/blog/snoring-exercises/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://snorly.app/id/blog/latihan-untuk-dengkuran/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://snorly.app/vi/blog/bai-tap-chong-ngay/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://snorly.app/tr/blog/horlama-egzersizleri/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://snorly.app/zh-hans/blog/snoring-exercises/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://snorly.app/ko/blog/snoring-exercises/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://snorly.app/zh-hant/blog/snoring-exercises/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://snorly.app/ru/blog/uprazhneniya-ot-hrapa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snorly.app/blog/snoring-exercises/"/>
+  </url>
+  <url>
     <loc>https://snorly.app/blog/shuteye-alternatives/</loc>
     <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://snorly.app/blog/shuteye-alternatives/"/>
@@ -355,29 +378,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snorly.app/blog/sleeping-position-to-stop-snoring/"/>
   </url>
   <url>
-    <loc>https://snorly.app/blog/snoring-exercises/</loc>
-    <lastmod>2026-09-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://snorly.app/blog/snoring-exercises/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://snorly.app/de/blog/uebungen-gegen-schnarchen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://snorly.app/fr/blog/exercices-anti-ronflement/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://snorly.app/es/blog/ejercicios-para-el-ronquido/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://snorly.app/it/blog/esercizi-contro-il-russare/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://snorly.app/pt-br/blog/exercicios-para-ronco/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://snorly.app/ja/blog/snoring-exercises/"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://snorly.app/nl/blog/oefeningen-tegen-snurken/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://snorly.app/pl/blog/cwiczenia-na-chrapanie/"/>
-    <xhtml:link rel="alternate" hreflang="th" href="https://snorly.app/th/blog/snoring-exercises/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://snorly.app/ar/blog/snoring-exercises/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://snorly.app/id/blog/latihan-untuk-dengkuran/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://snorly.app/vi/blog/bai-tap-chong-ngay/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://snorly.app/tr/blog/horlama-egzersizleri/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://snorly.app/zh-hans/blog/snoring-exercises/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://snorly.app/ko/blog/snoring-exercises/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://snorly.app/zh-hant/blog/snoring-exercises/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://snorly.app/ru/blog/uprazhneniya-ot-hrapa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://snorly.app/blog/snoring-exercises/"/>
-  </url>
-  <url>
     <loc>https://snorly.app/blog/why-do-i-snore-all-of-a-sudden/</loc>
     <lastmod>2026-09-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://snorly.app/blog/why-do-i-snore-all-of-a-sudden/"/>
@@ -585,6 +585,29 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snorly.app/blog/why-do-i-snore/"/>
   </url>
   <url>
+    <loc>https://snorly.app/free-snoring-app/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snorly.app/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://snorly.app/de/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snorly.app/fr/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://snorly.app/es/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://snorly.app/it/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://snorly.app/pt-br/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://snorly.app/ja/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://snorly.app/nl/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://snorly.app/pl/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://snorly.app/th/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://snorly.app/ar/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://snorly.app/id/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://snorly.app/vi/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://snorly.app/tr/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://snorly.app/zh-hans/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://snorly.app/ko/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://snorly.app/zh-hant/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://snorly.app/ru/free-snoring-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snorly.app/free-snoring-app/"/>
+  </url>
+  <url>
     <loc>https://snorly.app/privacy/</loc>
     <lastmod>2026-11-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://snorly.app/privacy/"/>
@@ -607,29 +630,6 @@
     <lastmod>2026-11-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://snorly.app/vs/sleep-cycle/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snorly.app/vs/sleep-cycle/"/>
-  </url>
-  <url>
-    <loc>https://snorly.app/free-snoring-app/</loc>
-    <lastmod>2026-11-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://snorly.app/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://snorly.app/de/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://snorly.app/fr/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://snorly.app/es/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://snorly.app/it/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://snorly.app/pt-br/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://snorly.app/ja/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://snorly.app/nl/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://snorly.app/pl/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="th" href="https://snorly.app/th/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://snorly.app/ar/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://snorly.app/id/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://snorly.app/vi/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://snorly.app/tr/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://snorly.app/zh-hans/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://snorly.app/ko/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://snorly.app/zh-hant/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://snorly.app/ru/free-snoring-app/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://snorly.app/free-snoring-app/"/>
   </url>
   <url>
     <loc>https://snorly.app/vs/shuteye/</loc>
