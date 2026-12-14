@@ -5,13 +5,6 @@
   <description>いびきについてのわかりやすい答え。自分がいびきをかいているか知る方法、いびきの音、悪化させる原因、対策が効いたか確かめる方法。Snorly開発チームより。</description>
   <language>ja</language>
   <item>
-    <title>睡眠時無呼吸症候群アプリ比較：何がわかるのか</title>
-    <link>https://snorly.app/ja/blog/best-sleep-apnea-apps/</link>
-    <guid>https://snorly.app/ja/blog/best-sleep-apnea-apps/</guid>
-    <pubDate>Sun, 01 Nov 2026 08:00:00 GMT</pubDate>
-    <description>睡眠時無呼吸症候群を診断できるスマートフォンアプリはありません。米国FDAの認可を受けたウォッチの機能、いびき録音アプリ、CPAPアプリを、測るものと向いている人で比較します。</description>
-  </item>
-  <item>
     <title>お酒でいびきがひどくなる理由と、何時間前にやめるか</title>
     <link>https://snorly.app/ja/blog/alcohol-and-snoring/</link>
     <guid>https://snorly.app/ja/blog/alcohol-and-snoring/</guid>
@@ -66,6 +59,13 @@
     <guid>https://snorly.app/ja/blog/snoring-vs-sleep-apnea/</guid>
     <pubDate>Wed, 02 Sep 2026 08:00:00 GMT</pubDate>
     <description>ただのいびきは安定した音です。睡眠時無呼吸は、いびき、10秒の沈黙、そしてあえぎという音になります。パターンの見つけ方、STOP-BANGの採点、検査の受け方を解説します。</description>
+  </item>
+  <item>
+    <title>睡眠時無呼吸症候群アプリ比較：何がわかるのか</title>
+    <link>https://snorly.app/ja/blog/best-sleep-apnea-apps/</link>
+    <guid>https://snorly.app/ja/blog/best-sleep-apnea-apps/</guid>
+    <pubDate>Sun, 01 Nov 2026 08:00:00 GMT</pubDate>
+    <description>睡眠時無呼吸症候群を診断できるスマートフォンアプリはありません。米国FDAの認可を受けたウォッチの機能、いびき録音アプリ、CPAPアプリを、測るものと向いている人で比較します。</description>
   </item>
   <item>
     <title>カタスレニアとは：寝ている時のうなり声と録音方法</title>
