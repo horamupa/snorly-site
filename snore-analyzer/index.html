@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snore Analyzer: Find Snoring in Any Recording · Snorly</title>
+<meta name="description" content="Free snore analyzer for a Voice Memos or other night recording. See when you snored, for how long and how loud. It runs in your browser and uploads nothing.">
+<link rel="canonical" href="https://snorly.app/snore-analyzer/">
+<link rel="alternate" hreflang="en" href="https://snorly.app/snore-analyzer/">
+<link rel="alternate" hreflang="x-default" href="https://snorly.app/snore-analyzer/">
+<meta name="apple-itunes-app" content="app-id=6743162754, app-argument=https://snorly.app/snore-analyzer/">
+<meta name="theme-color" content="#1a1a1c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Snorly">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Snore Analyzer: Find Snoring in Any Recording">
+<meta property="og:description" content="Free snore analyzer for a Voice Memos or other night recording. See when you snored, for how long and how loud. It runs in your browser and uploads nothing.">
+<meta property="og:url" content="https://snorly.app/snore-analyzer/">
+<meta property="og:image" content="https://snorly.app/assets/img/og-home.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/img/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Snorly" href="/feed.xml">
+
+<style>@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-400-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-500-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-600-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-var-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-var-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://snorly.app/#organization","name":"Snorly","url":"https://snorly.app/","logo":{"@type":"ImageObject","url":"https://snorly.app/assets/img/icon-512.png","width":512,"height":512},"sameAs":["https://apps.apple.com/app/id6743162754"],"email":"hello@builtfor.app"},{"@type":"WebSite","@id":"https://snorly.app/#website","name":"Snorly","url":"https://snorly.app/","inLanguage":"en","publisher":{"@id":"https://snorly.app/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Snorly","item":"https://snorly.app/"},{"@type":"ListItem","position":2,"name":"Snore Analyzer: Find Snoring in Any Recording","item":"https://snorly.app/snore-analyzer/"}]},{"@type":"WebPage","@id":"https://snorly.app/snore-analyzer/#webpage","url":"https://snorly.app/snore-analyzer/","name":"Snore Analyzer: Find Snoring in Any Recording","description":"Free snore analyzer for a Voice Memos or other night recording. See when you snored, for how long and how loud. It runs in your browser and uploads nothing.","inLanguage":"en","isPartOf":{"@id":"https://snorly.app/#website"},"dateModified":"2026-12-21","author":{"@type":"Person","@id":"https://snorly.app/#author","name":"Mikhail Manev","url":"https://snorly.app/author/mikhail-manev/","jobTitle":"Developer of Snorly","worksFor":{"@id":"https://snorly.app/#organization"}},"publisher":{"@id":"https://snorly.app/#organization"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="/" aria-label="Snorly"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2"/></filter>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#1c1c1f"/>
+  <g stroke-width="3.2" stroke-linecap="round" fill="none">
+    <g filter="url(#g)" opacity=".7">
+      <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e"/>
+      <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000"/>
+      <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661"/>
+    </g>
+    <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e" stroke-dasharray="3 3.1"/>
+    <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000" stroke-dasharray="3 3.1"/>
+    <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661" stroke-dasharray="3 3.1"/>
+    <path d="M6 32 A26 26 0 0 1 32 6" stroke="#2a3a2e" stroke-dasharray="3 3.1"/>
+  </g>
+  <circle cx="32" cy="32" r="7" fill="#ff3a3a"/>
+  <circle cx="32" cy="32" r="9" fill="#ff3a3a" opacity=".35" filter="url(#g)"/>
+</svg>
+<span>Snorly</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/blog/">Blog</a>
+<a class="hide-m" href="/snore-score/">Snore Score</a>
+<a class="hide-m" href="/vs/snorelab/">vs SnoreLab</a>
+<details class="lang"><summary aria-label="Language: English">EN</summary><ul><li><a href="/snore-analyzer/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/th/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+<a class="btn btn-led" href="https://apps.apple.com/app/apple-store/id6743162754?pt=123192429&ct=page&mt=8" rel="noopener">Get the app</a>
+</nav></div></header>
+<main id="main">
+<article>
+<header class="article-head prose"><h1>Snore Analyzer: Find Snoring in Any Recording</h1></header>
+<div class="prose"><p class="lead">Drop a recording of your night and see when you snored, for how long and how loud. The file is analyzed in this browser and never uploaded.</p>
+<section id="snore-analyzer" class="tile-lg" aria-label="Snore analyzer">
+<noscript><b>This analyzer needs JavaScript. Turn it on in your browser settings and reload the page.</b></noscript>
+<div class="sa-panel" data-show="idle">
+<b class="sa-error" data-el="error" hidden></b>
+<label class="sa-drop" data-el="drop"><input type="file" data-el="file" accept="audio/*,video/*,.m4a,.mp3,.wav,.aac,.mp4,.mov"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l6 6h-4v6h-4V9H6zM4 18h16v3H4z"/></svg><b>Drop a recording here or choose a file</b><small>M4A from Voice Memos, MP3, WAV or a phone video</small></label>
+</div>
+<div class="sa-panel" data-show="working" hidden>
+<b class="sa-name" data-el="name"></b>
+<div class="sa-meter" aria-hidden="true"><i data-el="meter"></i></div>
+<span class="sa-progress" data-el="progress"></span>
+<button class="btn" type="button" data-el="cancel">Cancel</button>
+</div>
+<dl class="sa-figures" data-show="result" data-el="figures" tabindex="-1" hidden><div><dt data-el="of">Snoring time</dt><dd data-el="time"></dd></div><div><dt>Snoring episodes</dt><dd data-el="episodes"></dd></div><div><dt>Loudest snoring, above the room</dt><dd data-el="loudest"></dd></div></dl>
+<div class="sa-empty" data-show="empty" data-el="empty" tabindex="-1" hidden><b>No snoring found in this recording.</b><span data-el="heard"></span><span data-el="tip">Set Sensitivity to High or record closer to the bed.</span></div>
+<div class="board" data-show="working result empty" hidden>
+<div class="matrix" data-el="matrix" role="img" aria-label="Loudness over the recording, snoring lit green"></div>
+<div class="axis" data-el="axis"><span></span><span></span><span></span></div>
+<div class="legend"><span class="q">No snoring</span><span class="l">Snoring</span></div>
+</div>
+<div class="sa-results" data-show="result empty" hidden>
+<fieldset class="sa-choice"><legend>Sensitivity</legend><label><input type="radio" name="sa-sensitivity" value="0.6"><span>Low</span></label><label><input type="radio" name="sa-sensitivity" value="0.3" checked><span>Normal</span></label><label><input type="radio" name="sa-sensitivity" value="0.12"><span>High</span></label></fieldset>
+<span class="sa-note" data-el="note" hidden></span>
+<div class="stack" data-el="list" data-show="result"></div>
+<div class="sa-actions"><button class="btn" type="button" data-el="more" hidden></button><button class="btn" type="button" data-el="again">Analyze another file</button></div>
+</div>
+<span class="sa-status" data-el="status" role="status"></span>
+<template data-el="row"><div class="clip"><button class="play" type="button"><svg class="sa-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l12 8-12 8z"/></svg><svg class="sa-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><div><b></b><small></small></div></div></template>
+</section><style>
+#snore-analyzer { padding: clamp(1.2rem, 4vw, 2rem); margin: 1.6rem 0 0; display: grid; gap: 1.4rem; }
+#snore-analyzer [hidden] { display: none !important; }
+#snore-analyzer .sa-panel { display: grid; gap: 1.2rem; justify-items: center; text-align: center; }
+#snore-analyzer .sa-error { color: var(--amber); font-weight: 500; }
+#snore-analyzer .sa-drop { position: relative; display: grid; justify-items: center; gap: 0.5rem; width: 100%; box-sizing: border-box; padding: clamp(2.2rem, 8vw, 3.6rem) 1rem; border: 2px dashed rgba(255, 255, 255, 0.18); border-radius: var(--r-card); box-shadow: var(--concave); cursor: pointer; transition: border-color 0.15s; }
+#snore-analyzer .sa-drop input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#snore-analyzer .sa-drop:hover, #snore-analyzer .sa-drop.over, #snore-analyzer .sa-drop:focus-within { border-color: var(--led); }
+#snore-analyzer .sa-drop:focus-within { outline: 2px solid var(--led); outline-offset: 3px; }
+#snore-analyzer .sa-drop svg { width: 34px; height: 34px; fill: var(--led); }
+#snore-analyzer .sa-drop b { color: #fff; font-weight: 600; }
+#snore-analyzer .sa-drop small { color: var(--text-2); }
+#snore-analyzer .sa-name { color: #fff; font-weight: 600; overflow-wrap: anywhere; }
+#snore-analyzer .sa-meter { width: min(100%, 340px); height: 12px; border-radius: 6px; overflow: hidden; box-shadow: var(--concave); }
+#snore-analyzer .sa-meter i { display: block; height: 100%; background: var(--light); transform: scaleX(0); transform-origin: left; transition: transform 0.3s linear; }
+#snore-analyzer .sa-progress { font-family: var(--mono); }
+#snore-analyzer .matrix { grid-template-columns: repeat(48, minmax(0, 1fr)); gap: clamp(1px, 0.4vw, 3px); }
+#snore-analyzer .matrix i { animation: none; }
+#snore-analyzer[data-state="result"] .matrix i.l { cursor: pointer; }
+#snore-analyzer .sa-figures { margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: center; outline: none; }
+#snore-analyzer .sa-figures div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+#snore-analyzer .sa-figures dt { font-size: 0.85rem; line-height: 1.35; color: var(--text-2); }
+#snore-analyzer .sa-figures dd { margin: 0; font: 600 clamp(1.3rem, 5vw, 1.9rem) var(--mono); color: #fff; white-space: nowrap; }
+#snore-analyzer .sa-empty { display: grid; gap: 0.4rem; text-align: center; outline: none; }
+#snore-analyzer .sa-empty b { color: #fff; font-size: 1.15rem; }
+#snore-analyzer .sa-empty span { color: var(--text-2); }
+#snore-analyzer .sa-results { display: grid; gap: 1.2rem; }
+#snore-analyzer .sa-note { display: block; font-size: 0.95rem; color: var(--amber); }
+#snore-analyzer .sa-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; }
+#snore-analyzer .sa-choice { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; }
+#snore-analyzer .sa-choice legend { font-size: 0.95rem; color: var(--text-2); margin: 0 auto 0.5rem; padding: 0; }
+#snore-analyzer .sa-choice label { position: relative; cursor: pointer; }
+#snore-analyzer .sa-choice input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#snore-analyzer .sa-choice span { display: grid; place-items: center; min-height: 44px; min-width: 5.4rem; padding: 0 1rem; border-radius: var(--r-btn); color: var(--text-2); font-weight: 500; }
+#snore-analyzer .sa-choice input:checked + span { color: var(--led); box-shadow: var(--concave); }
+#snore-analyzer .sa-choice input:focus-visible + span { outline: 2px solid var(--led); outline-offset: 2px; }
+#snore-analyzer .clip { grid-template-columns: 44px 1fr; }
+#snore-analyzer .clip .play { border: 0; padding: 0; cursor: pointer; }
+#snore-analyzer .clip:not(.on) .sa-pause, #snore-analyzer .clip.on .sa-play { display: none; }
+#snore-analyzer .clip.on .play { color: var(--led); box-shadow: var(--concave); }
+#snore-analyzer .clip .sa-pause { margin-left: 0; }
+#snore-analyzer .clip b, #snore-analyzer .clip small { display: block; }
+#snore-analyzer .sa-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.sr-product { align-items: center; gap: 2rem; margin-top: 3.5rem; }
+.sr-product h2 { margin: 0 0 0.6em; }
+.sr-product .phone { max-width: 250px; border-radius: 34px; padding: 8px; }
+.sr-product .phone img { border-radius: 27px; }
+</style><script>
+(() => {
+  // ---------- calculations ----------
+  const RATE = 16000;            // the sound model listens at 16 kHz
+  const WINDOW = 15600;          // and names one sound per 0.975 s: one frame here
+  const FRAME = WINDOW / RATE;
+  const SILENCE = -100;          // dBFS of digital silence
+  const GAP = 10;                // frames: snores less than about 10 s apart are one episode
+
+  // Loudness of a piece of audio in dBFS, without the constant offset some microphones add.
+  function levelDb(samples) {
+    let sum = 0, squares = 0;
+    for (const v of samples) { sum += v; squares += v * v; }
+    const mean = sum / samples.length;
+    return 10 * Math.log10(Math.max(1e-10, squares / samples.length - mean * mean));
+  }
+
+  // The loudest tenth of a second in a frame, and the frame as a whole.
+  function frameLevels(samples) {
+    let peak = SILENCE;
+    for (let o = 0; o < samples.length; o += WINDOW / 10) peak = Math.max(peak, levelDb(samples.subarray(o, o + WINDOW / 10)));
+    return [peak, levelDb(samples)];
+  }
+
+  // The room's own noise: the level that 20% of the frames stay under.
+  function roomDb(levels) {
+    const heard = levels.filter(v => v > SILENCE).sort((a, b) => a - b);
+    return heard.length ? heard[Math.floor(heard.length * 0.2)] : SILENCE;
+  }
+
+  // Frames scored as snoring, joined into episodes. A single frame on its own is not an episode.
+  function episodes(frames, threshold, room) {
+    const list = [];
+    let last = null;
+    frames.snore.forEach((score, i) => {
+      if (score < threshold) return;
+      if (last && i - last.to <= GAP) { last.to = i + 1; last.hits++; }
+      else list.push(last = { from: i, to: i + 1, hits: 1 });
+    });
+    return list.filter(e => e.hits > 1).map(e => {
+      let peak = SILENCE;
+      for (let i = e.from; i < e.to; i++) peak = Math.max(peak, frames.peak[i]);
+      return { from: e.from, to: e.to, above: Math.max(0, peak - room) };
+    });
+  }
+
+  function figures(list) {
+    return {
+      time: list.reduce((sum, e) => sum + e.to - e.from, 0) * FRAME,
+      count: list.length,
+      loudest: list.reduce((top, e) => Math.max(top, e.above), 0),
+    };
+  }
+
+  // Peak of each bar. A bar with no frame yet stays undefined.
+  function barPeaks(values, length, count) {
+    const width = length / count;
+    return Array.from({ length: count }, (_, i) => {
+      const from = Math.floor(i * width), to = Math.max(from + 1, Math.ceil((i + 1) * width));
+      let peak;
+      for (let k = from; k < to; k++) if (values[k] !== undefined && !(values[k] <= peak)) peak = values[k];
+      return peak;
+    });
+  }
+
+  function duration(seconds) {
+    const s = Math.round(seconds), pad = n => String(n).padStart(2, '0');
+    const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
+    return (h ? h + ':' + pad(m) : m) + ':' + pad(s % 60);
+  }
+
+  // ---------- reading the file in packs ----------
+  // decodeAudioData only takes a complete file, so every pack is made into a small file of its own.
+  // A whole night decoded at once would not fit in a phone's memory.
+  const PACK = 120;              // seconds per pack
+  const WHOLE = 20 * 60;         // formats this page cannot cut are read whole, up to this length
+  const text = (b, o) => String.fromCharCode(b[o], b[o + 1], b[o + 2], b[o + 3]);
+  const read = async (file, from, to) => new Uint8Array(await file.slice(from, to).arrayBuffer());
+  const ascii = s => Uint8Array.from(s, c => c.charCodeAt(0));
+  const known = d => (isFinite(d) && d > 0 ? d : 0);
+
+  async function open(file) {
+    const head = await read(file, 0, 12);
+    if (head.length < 12) throw new Error('unreadable');
+    const kind = text(head, 4);
+    if (text(head, 0) === 'RIFF' && text(head, 8) === 'WAVE') return (await openWav(file)) || openWhole();
+    if (['ftyp', 'moov', 'mdat', 'wide', 'free', 'skip'].includes(kind)) return (await openMp4(file)) || openWhole();
+    if (text(head, 0).startsWith('ID3') || (head[0] === 0xff && (head[1] & 0xe0) === 0xe0)) return openStream(file);
+    return openWhole();
+  }
+
+  // Duration as the browser's own player reads it.
+  const metadata = () => new Promise(done => {
+    if (player.readyState >= 1) return done(known(player.duration));
+    const end = () => done(known(player.duration));
+    player.addEventListener('loadedmetadata', end, { once: true });
+    player.addEventListener('error', end, { once: true });
+    setTimeout(end, 5000);
+  });
+
+  async function openWhole() {
+    const total = await metadata();
+    if (total > WHOLE || (!total && s.file.size > 30e6)) throw new Error('long');
+    return { total, packs: [{ load: () => s.file.arrayBuffer(), done: 1 }] };
+  }
+
+  // MP3 and AAC streams: a decoder finds the next frame by itself, so plain byte ranges work.
+  async function openStream(file) {
+    const total = await metadata();
+    const step = total ? Math.ceil(file.size / total * PACK) : 2e6;
+    const packs = [];
+    for (let o = 0; o < file.size; o += step) packs.push({ load: () => file.slice(o, o + step).arrayBuffer(), done: Math.min(1, (o + step) / file.size) });
+    return { total, packs };
+  }
+
+  async function openWav(file) {
+    let fmt = null;
+    for (let at = 12; at + 8 <= file.size;) {
+      const h = await read(file, at, at + 8), size = new DataView(h.buffer).getUint32(4, true), id = text(h, 0);
+      if (id === 'fmt ') fmt = await read(file, at + 8, at + 8 + size);
+      if (id === 'data') {
+        if (!fmt) return null;
+        const v = new DataView(fmt.buffer), byteRate = v.getUint32(8, true), align = v.getUint16(12, true);
+        const from = at + 8, length = size && from + size <= file.size ? size : file.size - from;
+        if (!byteRate || !align) return null;
+        const step = Math.max(1, Math.floor(byteRate * PACK / align)) * align, packs = [];
+        for (let o = 0; o < length; o += step) {
+          const n = Math.min(step, length - o);
+          packs.push({ load: () => new Blob([wavHeader(fmt, n), file.slice(from + o, from + o + n)]).arrayBuffer(), at: o / byteRate, done: (o + n) / length });
+        }
+        return { total: length / byteRate, packs };
+      }
+      at += 8 + size + (size & 1);
+    }
+    return null;
+  }
+
+  function wavHeader(fmt, n) {
+    const b = new Uint8Array(28 + fmt.length), v = new DataView(b.buffer);
+    b.set(ascii('RIFF'), 0); v.setUint32(4, 20 + fmt.length + n, true); b.set(ascii('WAVEfmt '), 8);
+    v.setUint32(16, fmt.length, true); b.set(fmt, 20); b.set(ascii('data'), 20 + fmt.length); v.setUint32(24 + fmt.length, n, true);
+    return b;
+  }
+
+  // M4A, MP4 and MOV: AAC frames from the sound track, each given a 7-byte ADTS header.
+  async function openMp4(file) {
+    const b = await topBox(file, 'moov');
+    if (!b) return null;
+    const v = new DataView(b.buffer, b.byteOffset, b.byteLength);
+    function* boxes(box) {
+      for (let at = box.from; at + 8 <= box.to;) {
+        let size = v.getUint32(at), head = 8;
+        if (size === 1) { size = Number(v.getBigUint64(at + 8)); head = 16; } else if (size === 0) size = box.to - at;
+        if (size < head) return;
+        yield { type: text(b, at + 4), from: at + head, to: Math.min(box.to, at + size) };
+        at += size;
+      }
+    }
+    const find = (box, ...path) => path.reduce((found, type) => found && [...boxes(found)].find(c => c.type === type), box);
+    const mdia = [...boxes({ from: 0, to: b.length })].filter(t => t.type === 'trak').map(t => find(t, 'mdia'))
+      .find(m => m && find(m, 'hdlr') && text(b, find(m, 'hdlr').from + 8) === 'soun');
+    if (!mdia) throw new Error('nosound');
+    const stbl = find(mdia, 'minf', 'stbl'), mdhd = find(mdia, 'mdhd');
+    const config = stbl && mdhd && audioConfig(b, v, find(stbl, 'stsd'), find);
+    const stsz = config && find(stbl, 'stsz'), stsc = find(stbl, 'stsc'), stts = find(stbl, 'stts'), co = find(stbl, 'stco') || find(stbl, 'co64');
+    if (!stsz || !stsc || !stts || !co) return null; // not AAC, or a fragmented file: read it whole
+    const scale = b[mdhd.from] === 1 ? v.getUint32(mdhd.from + 20) : v.getUint32(mdhd.from + 12);
+    const n = v.getUint32(stsz.from + 8), fixed = v.getUint32(stsz.from + 4);
+    if (!n || !scale) return null;
+    const size = i => fixed || v.getUint32(stsz.from + 12 + 4 * i);
+    const wide = co.type === 'co64', chunks = v.getUint32(co.from + 4);
+    const chunkAt = c => (wide ? Number(v.getBigUint64(co.from + 8 + 8 * c)) : v.getUint32(co.from + 8 + 4 * c));
+    const offsets = new Float64Array(n), runs = v.getUint32(stsc.from + 4);
+    for (let r = 0, i = 0; r < runs; r++) {
+      const e = stsc.from + 8 + 12 * r, last = r + 1 < runs ? v.getUint32(e + 12) - 1 : chunks;
+      for (let c = v.getUint32(e) - 1; c < last && i < n; c++) {
+        for (let k = 0, at = chunkAt(c); k < v.getUint32(e + 4) && i < n; k++) { offsets[i] = at; at += size(i++); }
+      }
+    }
+    const tick = new Float64Array(n + 1);
+    let i = 0;
+    for (let r = 0, e = stts.from + 8; r < v.getUint32(stts.from + 4); r++, e += 8) {
+      for (let k = 0; k < v.getUint32(e) && i < n; k++, i++) tick[i + 1] = tick[i] + v.getUint32(e + 4);
+    }
+    for (; i < n; i++) tick[i + 1] = tick[i] + 1024;
+    const per = Math.max(1, Math.round(PACK * n / (tick[n] / scale))), packs = [];
+    // Frames that sit next to each other in the file are read in one go; a video keeps its picture between them.
+    async function load(a, z) {
+      let length = 0;
+      for (let k = a; k < z; k++) length += 7 + size(k);
+      const out = new Uint8Array(length);
+      for (let k = a, o = 0; k < z;) {
+        let end = k + 1;
+        while (end < z && offsets[end] === offsets[end - 1] + size(end - 1)) end++;
+        const bytes = await read(file, offsets[k], offsets[end - 1] + size(end - 1));
+        for (let p = 0; k < end; p += size(k), o += 7 + size(k), k++) { out.set(adts(config, size(k)), o); out.set(bytes.subarray(p, p + size(k)), o + 7); }
+      }
+      return out.buffer;
+    }
+    for (let a = 0; a < n; a += per) {
+      const z = Math.min(n, a + per);
+      packs.push({ load: () => load(a, z), at: tick[a] / scale, done: z / n });
+    }
+    return { total: tick[n] / scale, packs };
+  }
+
+  async function topBox(file, type) {
+    for (let at = 0; at + 8 <= file.size;) {
+      const h = await read(file, at, at + 16), v = new DataView(h.buffer);
+      let size = v.getUint32(0), head = 8;
+      if (size === 1 && h.length === 16) { size = Number(v.getBigUint64(8)); head = 16; } else if (size === 0) size = file.size - at;
+      if (size < head) return null;
+      if (text(h, 4) === type) return read(file, at + head, at + size);
+      at += size;
+    }
+    return null;
+  }
+
+  // Codec settings from the esds box. Only AAC (LC, and HE-AAC through its LC core) fits in ADTS.
+  function audioConfig(b, v, stsd, find) {
+    const entry = stsd && find({ from: stsd.from + 8, to: stsd.to }, 'mp4a');
+    if (!entry) return null;
+    const version = v.getUint16(entry.from + 8);
+    const inner = { from: entry.from + 28 + (version === 1 ? 16 : version === 2 ? 36 : 0), to: entry.to };
+    const esds = find(inner, 'esds') || find(inner, 'wave', 'esds');
+    if (!esds) return null;
+    let o = esds.from + 4, info = null;
+    const length = () => { let n = 0, c; do { c = b[o++]; n = (n << 7) | (c & 0x7f); } while (c & 0x80 && o < esds.to); return n; };
+    while (o < esds.to && !info) {
+      const tag = b[o++], size = length();
+      if (tag === 3) { const flags = b[o + 2]; o += 3; if (flags & 0x80) o += 2; if (flags & 0x40) o += 1 + b[o]; if (flags & 0x20) o += 2; }
+      else if (tag === 4) o += 13;
+      else if (tag === 5) info = b.subarray(o, o + size);
+      else o += size;
+    }
+    if (!info || info.length < 2) return null;
+    let bit = 0;
+    const bits = count => { let x = 0; for (let k = 0; k < count; k++, bit++) x = (x << 1) | ((info[bit >> 3] >> (7 - (bit & 7))) & 1); return x; };
+    let type = bits(5);
+    const rate = bits(4), channels = bits(4);
+    if (type === 5 || type === 29) { if (bits(4) === 15) bits(24); type = bits(5); }
+    if (type < 1 || type > 4 || rate > 12 || !channels || channels > 7) return null;
+    return { type, rate, channels };
+  }
+
+  function adts({ type, rate, channels }, size) {
+    const n = size + 7;
+    return new Uint8Array([0xff, 0xf1, ((type - 1) << 6) | (rate << 2) | (channels >> 2), ((channels & 3) << 6) | (n >> 11), (n >> 3) & 0xff, ((n & 7) << 5) | 0x1f, 0xfc]);
+  }
+
+  // One pack in, mono samples at 16 kHz out.
+  async function decode(bytes) {
+    const audio = await new OfflineAudioContext(1, 1, RATE).decodeAudioData(bytes);
+    const count = audio.numberOfChannels;
+    if (count === 1) return audio.getChannelData(0);
+    const out = new Float32Array(audio.length);
+    for (let c = 0; c < count; c++) { const d = audio.getChannelData(c); for (let i = 0; i < d.length; i++) out[i] += d[i] / count; }
+    return out;
+  }
+
+  // ---------- the sound model ----------
+  // YAMNet, an open model trained on Google's AudioSet, run by MediaPipe inside this page.
+  // It is fetched on the first analysis only, so opening the page loads nothing extra.
+  const LIB = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-audio@1.5.0';
+  const MODEL = 'https://storage.googleapis.com/mediapipe-models/audio_classifier/yamnet/float32/1/yamnet.tflite';
+  let model = null;
+  function loadModel() {
+    model = model || (async () => {
+      const { FilesetResolver, AudioClassifier } = await import(LIB + '/audio_bundle.mjs');
+      const files = await FilesetResolver.forAudioTasks(LIB + '/wasm');
+      return AudioClassifier.createFromOptions(files, { baseOptions: { modelAssetPath: MODEL }, maxResults: -1 });
+    })();
+    model.catch(() => { model = null; });
+    return model;
+  }
+
+  // ---------- page ----------
+  const BARS = 48, FIRST_ROWS = 10;
+  const root = document.getElementById('snore-analyzer');
+  const el = Object.fromEntries([...root.querySelectorAll('[data-el]')].map(n => [n.dataset.el, n]));
+  const bars = Array.from({ length: BARS }, () => el.matrix.appendChild(document.createElement('i')));
+  const player = new Audio();
+  let state = 'idle';
+  let jobs = 0;      // the analysis that still counts
+  let s = null;      // the current file and what was found in it
+  let playing = null;
+  let showAll = false;
+
+  const ERRORS = {
+    unreadable: 'This file does not open here. Use an M4A, MP3, WAV or MP4 file.',
+    nosound: 'This video has no sound.',
+    model: 'The sound model did not load. Check your connection and drop the file again.',
+    silent: 'This recording is silent. Check that the microphone was on, then record again.',
+    long: 'This file is too long to read in one go. Save it as MP3 or compressed M4A and drop it again.',
+  };
+
+  function show(next, message) {
+    state = root.dataset.state = next;
+    for (const n of root.querySelectorAll('[data-show]')) n.hidden = !n.dataset.show.split(' ').includes(next);
+    el.status.textContent = message || '';
+  }
+
+  function reset() {
+    jobs++;
+    stopPlayback();
+    player.removeAttribute('src');
+    player.load();
+    if (s) URL.revokeObjectURL(s.url);
+    s = null;
+    el.file.value = '';
+  }
+
+  function fail(message) {
+    reset();
+    show('idle', message);
+    el.error.textContent = message;
+    el.error.hidden = false;
+    el.file.focus();
+  }
+
+  const threshold = () => Number(root.querySelector('input[name="sa-sensitivity"]:checked').value);
+  const count = n => n + (n === 1 ? ' snoring episode' : ' snoring episodes');
+
+  // ---------- analysis ----------
+  async function analyze(file) {
+    if (!file || state === 'working') return;
+    reset();
+    const job = jobs;
+    s = { file, url: URL.createObjectURL(file), total: 0, fed: 0, done: 0, lost: 0, carry: new Float32Array(0), room: SILENCE, list: [],
+      frames: { snore: [], label: [], peak: [], mean: [] } };
+    player.src = s.url;
+    el.error.hidden = true;
+    el.name.textContent = file.name;
+    el.progress.textContent = model ? 'Reading the file' : 'Loading the sound model, about 28 MB';
+    el.meter.style.transform = 'scaleX(0)';
+    show('working', 'Analyzing ' + file.name + '.');
+    draw();
+    el.cancel.focus();
+    const ready = loadModel();
+    let source, classifier;
+    try { source = await open(file); } catch (error) { return job === jobs && fail(ERRORS[error.message] || ERRORS.unreadable); }
+    try { classifier = await ready; } catch { return job === jobs && fail(ERRORS.model); }
+    if (job !== jobs) return;
+    s.total = source.total;
+    progress();
+    try {
+      for (const pack of source.packs) {
+        let samples = null;
+        try { samples = await decode(await pack.load()); } catch { s.lost += (pack.done - s.done) * s.total; }
+        if (job !== jobs) return;
+        if (samples) await feed(classifier, samples, pack.at, job);
+        if (job !== jobs) return;
+        s.done = pack.done;
+        progress();
+        draw();
+      }
+      if (s.carry.length >= RATE / 2) label(classifier, s.carry);
+    } catch {
+      return job === jobs && fail(ERRORS.unreadable);
+    }
+    if (!s.frames.snore.length) return fail(ERRORS.unreadable);
+    if (!s.frames.mean.some(v => v > SILENCE)) return fail(ERRORS.silent);
+    s.length = s.fed / RATE;
+    s.room = roomDb(s.frames.mean);
+    showAll = false;
+    settle(true);
+    (state === 'result' ? el.figures : el.empty).focus();
+  }
+
+  // Lets the page draw and take a click between batches. Unlike a timer, a message is not slowed down in a background tab.
+  const channel = new MessageChannel();
+  const pause = () => new Promise(done => { channel.port1.onmessage = done; channel.port2.postMessage(0); });
+
+  const join = (a, b) => { const out = new Float32Array(a.length + b.length); out.set(a); out.set(b, a.length); return out; };
+
+  // Packs are placed by their start time when the file states it, so a pack that failed leaves a quiet gap, not a shift.
+  async function feed(classifier, samples, at, job) {
+    if (at !== undefined) {
+      const gap = Math.round(at * RATE) - s.fed;
+      if (gap > 0) samples = join(new Float32Array(gap), samples);
+      else if (gap < 0) samples = samples.subarray(Math.min(-gap, samples.length));
+    }
+    s.fed += samples.length;
+    const buffer = join(s.carry, samples), whole = buffer.length - buffer.length % WINDOW;
+    for (let o = 0; o < whole; o += WINDOW * 32) {
+      label(classifier, buffer.subarray(o, Math.min(whole, o + WINDOW * 32)));
+      await pause();
+      if (job !== jobs) return;
+    }
+    s.carry = buffer.slice(whole);
+  }
+
+  function label(classifier, samples) {
+    const f = s.frames;
+    classifier.classify(samples, RATE).forEach((result, k) => {
+      const names = result.classifications[0].categories;
+      const [peak, mean] = frameLevels(samples.subarray(k * WINDOW, (k + 1) * WINDOW));
+      f.snore.push((names.find(c => c.categoryName === 'Snoring') || { score: 0 }).score);
+      f.label.push(names[0] ? names[0].categoryName : '');
+      f.peak.push(peak);
+      f.mean.push(mean);
+    });
+  }
+
+  function progress() {
+    const done = duration(s.fed / RATE);
+    el.progress.textContent = 'Analyzing ' + done + (s.total ? ' of ' + duration(s.total) : '');
+    el.meter.style.transform = 'scaleX(' + s.done + ')';
+  }
+
+  // ---------- drawing ----------
+  function draw() {
+    const f = s.frames, n = f.snore.length, working = s.length === undefined;
+    const room = working ? roomDb(f.mean) : s.room;
+    s.list = episodes(f, threshold(), room);
+    const expected = s.total || (s.done ? s.fed / RATE / s.done : 0);
+    const length = working ? Math.max(n, Math.ceil(expected / FRAME), 1) : n;
+    const above = f.peak.map(p => (p > SILENCE ? Math.max(0, p - room) : 0));
+    barPeaks(above, length, BARS).forEach((peak, i) => {
+      const from = i * length / BARS, to = from + length / BARS;
+      bars[i].className = s.list.some(e => e.from < to && e.to > from) ? 'l' : 'q';
+      bars[i].style.setProperty('--h', peak === undefined ? 0 : Math.round(8 + Math.min(1, peak / 40) * 92));
+    });
+    [0, length / 2, length].forEach((at, i) => { el.axis.children[i].textContent = duration(Math.min(at * FRAME, working ? expected || Infinity : s.length)); });
+  }
+
+  // Result or empty, for the chosen sensitivity.
+  function settle(announce) {
+    stopPlayback();
+    draw();
+    const list = s.list, found = list.length > 0;
+    show(found ? 'result' : 'empty', announce ? (found ? count(list.length) + ' found.' : 'No snoring found.') : '');
+    el.note.textContent = s.lost ? duration(s.lost) + ' of this recording would not decode and is not counted.' : '';
+    el.note.hidden = !s.lost;
+    if (!found) {
+      el.heard.textContent = heard();
+      el.heard.hidden = !el.heard.textContent;
+      el.tip.hidden = threshold() === 0.12;
+      return;
+    }
+    const fig = figures(list);
+    el.time.textContent = duration(fig.time);
+    el.of.textContent = 'Snoring time, of ' + duration(s.length) + ' recorded';
+    el.episodes.textContent = fig.count;
+    el.loudest.textContent = Math.round(fig.loudest) + ' dB';
+    const loudest = [...list].sort((a, b) => b.above - a.above);
+    el.list.replaceChildren(...loudest.slice(0, showAll ? Infinity : FIRST_ROWS).map(row));
+    el.more.hidden = showAll || list.length <= FIRST_ROWS;
+    el.more.textContent = 'Show all ' + list.length;
+  }
+
+  // The two sounds the model named most often in the loudest tenth of the file.
+  function heard() {
+    const f = s.frames, tally = {};
+    const loud = f.peak.map((p, i) => i).sort((a, b) => f.peak[b] - f.peak[a]).slice(0, Math.max(1, Math.ceil(f.peak.length / 10)));
+    for (const i of loud) if (f.label[i] && f.label[i] !== 'Silence') tally[f.label[i]] = (tally[f.label[i]] || 0) + 1;
+    const top = Object.keys(tally).sort((a, b) => tally[b] - tally[a]).slice(0, 2);
+    return top.length ? 'Loudest sounds: ' + top.join(', ') + '.' : '';
+  }
+
+  const about = e => duration((e.to - e.from) * FRAME) + ' · ' + Math.round(e.above) + ' dB above the room';
+
+  function row(e) {
+    const node = el.row.content.firstElementChild.cloneNode(true);
+    node.querySelector('b').textContent = 'at ' + duration(e.from * FRAME);
+    node.querySelector('small').textContent = about(e);
+    node.querySelector('.play').onclick = () => toggle(e);
+    e.node = node;
+    mark(e, false);
+    return node;
+  }
+
+  // ---------- playback ----------
+  function mark(e, on) {
+    e.node.classList.toggle('on', on);
+    e.node.querySelector('.play').setAttribute('aria-label', (on ? 'Pause ' : 'Play ') + 'snoring at ' + duration(e.from * FRAME));
+  }
+
+  function stopPlayback() {
+    player.pause();
+    if (playing && playing.node) mark(playing, false);
+    playing = null;
+  }
+
+  function toggle(e) {
+    if (e === playing && !player.paused) { player.pause(); return mark(e, false); }
+    if (e !== playing) {
+      stopPlayback();
+      playing = e;
+      player.currentTime = Math.max(0, e.from * FRAME - 1); // one second before the snoring starts
+    }
+    mark(e, true);
+    player.play().catch(error => {
+      if (error.name === 'AbortError' || playing !== e) return;
+      stopPlayback();
+      e.node.querySelector('small').textContent = 'This part does not play in this browser.';
+    });
+  }
+  player.onended = stopPlayback;
+  player.ontimeupdate = () => { if (playing && player.currentTime >= playing.to * FRAME + 0.5) stopPlayback(); };
+
+  el.matrix.onclick = event => {
+    const at = bars.indexOf(event.target);
+    if (state !== 'result' || at < 0) return;
+    const n = s.frames.snore.length, from = at * n / BARS, to = from + n / BARS;
+    const e = s.list.filter(x => x.from < to && x.to > from).sort((a, b) => b.above - a.above)[0];
+    if (!e) return;
+    if (!e.node || !e.node.isConnected) { showAll = true; settle(); }
+    toggle(e);
+    e.node.scrollIntoView({ block: 'nearest' });
+  };
+
+  // ---------- input ----------
+  el.file.onchange = () => analyze(el.file.files[0]);
+  root.addEventListener('dragover', event => {
+    if (state === 'working') return;
+    event.preventDefault();
+    el.drop.classList.add('over');
+  });
+  root.addEventListener('dragleave', event => { if (!root.contains(event.relatedTarget)) el.drop.classList.remove('over'); });
+  root.addEventListener('drop', event => {
+    el.drop.classList.remove('over');
+    if (state === 'working') return;
+    event.preventDefault();
+    analyze(event.dataTransfer.files[0]);
+  });
+  for (const input of root.querySelectorAll('input[name="sa-sensitivity"]')) input.onchange = () => { if (s && state !== 'working') settle(); };
+  el.more.onclick = () => { showAll = true; settle(); };
+  el.cancel.onclick = () => { reset(); show('idle', 'Cancelled.'); el.file.focus(); };
+  el.again.onclick = () => { reset(); show('idle'); el.file.focus(); };
+})();
+</script><section class="sr-product grid grid-2">
+<div><h2>See every snore of every night with Snorly</h2><p>Snorly listens all night on your iPhone, keeps the snoring as clips and gives the night a score from 0 to 100. Free every night, no account.</p><a class="btn btn-led" href="/">See Snorly</a></div>
+<div class="phone"><img src="/assets/img/screens/history-540.webp" width="540" height="1174" alt="Snorly history screen with a night score of 92, 2 hours 15 minutes of snoring and a loudness timeline from 9 PM to 5 AM" loading="lazy" decoding="async"></div>
+</section><h2>Questions</h2>
+<h3>How do I analyze a Voice Memos recording?</h3>
+<p>On iPhone, open Voice Memos, tap the recording, tap the More button (three dots), choose Share and then Save to Files. Back on this page, tap the box above, choose Browse and pick the file. On a Mac, drag the recording out of Voice Memos onto the box.</p>
+<h3>Is there a free app that can tell me if I snore?</h3>
+<p>Yes. On iPhone, our app Snorly finds and keeps your snoring every night without payment. The <a href="/free-snoring-app/">free snoring app comparison</a> shows what SnoreLab and other apps let you hear for free.</p>
+<h3>Can a snore analyzer tell if I have sleep apnea?</h3>
+<p>No. It finds snoring, and a phone recording cannot tell you whether your oxygen dropped. Long silences inside loud snoring that end with a gasp or a snort are worth playing to a doctor. <a href="/blog/snoring-vs-sleep-apnea/">Snoring vs sleep apnea</a> explains what to listen for.</p>
+<h2>Read next</h2>
+<ul class="card-list">
+<li><a class="card" href="/snore-recorder/"><b>Snore recorder</b><span>No recording yet? Record tonight in your browser and play back the loud moments.</span></a></li>
+<li><a class="card" href="/blog/what-does-snoring-sound-like/"><b>What does snoring sound like?</b><span>Compare what you found with real recordings of light, moderate and severe snoring.</span></a></li>
+<li><a class="card" href="/snore-score/"><b>What is a snore score?</b><span>How a night of audio becomes one number, and what counts as loud in decibels.</span></a></li>
+</ul>
+<p class="disclaimer">Snorly is a snore recorder and tracker, not a medical device. It does not diagnose sleep apnea or any other condition. If you notice pauses in breathing, gasping or daytime sleepiness, talk to a doctor.</p></div>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div><a class="logo" href="/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2"/></filter>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#1c1c1f"/>
+  <g stroke-width="3.2" stroke-linecap="round" fill="none">
+    <g filter="url(#g)" opacity=".7">
+      <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e"/>
+      <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000"/>
+      <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661"/>
+    </g>
+    <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e" stroke-dasharray="3 3.1"/>
+    <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000" stroke-dasharray="3 3.1"/>
+    <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661" stroke-dasharray="3 3.1"/>
+    <path d="M6 32 A26 26 0 0 1 32 6" stroke="#2a3a2e" stroke-dasharray="3 3.1"/>
+  </g>
+  <circle cx="32" cy="32" r="7" fill="#ff3a3a"/>
+  <circle cx="32" cy="32" r="9" fill="#ff3a3a" opacity=".35" filter="url(#g)"/>
+</svg>
+<span>Snorly</span></a><p class="small" style="margin-top:.8rem;max-width:34ch">Snore recorder for iPhone. Snore Tracker &amp; Recorder App.</p>
+<p><a class="btn" href="https://apps.apple.com/app/apple-store/id6743162754?pt=123192429&ct=page&mt=8" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.8C6.1 6.9 4.5 7.9 3.6 9.5c-1.9 3.3-.5 8.1 1.4 10.8.9 1.3 2 2.8 3.4 2.7 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9c1.5 0 2.4-1.3 3.3-2.6 1-1.5 1.5-3 1.5-3.1-.1 0-2.8-1.1-2.8-4.7zM14 5.2c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a></p></div>
+<div><p class="foot-h">Learn</p><ul><li><a href="/blog/how-to-stop-snoring/">How to stop snoring: 9 fixes ranked by evidence</a></li><li><a href="/blog/how-to-know-if-you-snore/">How to tell if you snore when you sleep alone</a></li><li><a href="/blog/why-do-i-snore/">Why do I snore? Find your cause in 5 nights</a></li><li><a href="/blog/snoring-vs-sleep-apnea/">Snoring vs Sleep Apnea: The Difference on a Recording</a></li><li><a href="/blog/how-to-record-yourself-snoring/">How to Record Yourself Snoring on iPhone: Memos vs App</a></li><li><a href="/blog/">Blog</a></li></ul></div>
+<div><p class="foot-h">Product</p><ul><li><a href="/snore-score/">Snore Score</a></li><li><a href="/vs/snorelab/">vs SnoreLab</a></li><li><a href="/free-snoring-app/">Free plan</a></li><li><a href="/snore-detection-app/">Snore detection</a></li><li><a href="/snoring-statistics/">Snoring statistics</a></li><li><a href="/support/">Support</a></li><li><a href="/author/mikhail-manev/">About the author</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="https://pressurepal.app/" rel="noopener">More apps</a></li></ul></div>
+<div class="legal"><p>Snorly is a snore recorder and tracker, not a medical device. It does not diagnose sleep apnea or any other condition. If you notice pauses in breathing, gasping or daytime sleepiness, talk to a doctor.</p><p>© 2026 Snorly · <a href="https://builtfor.app/">BuiltFor</a> · <a href="mailto:hello@builtfor.app">hello@builtfor.app</a></p></div>
+</div></footer>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b334486ee597442d98d67a2e1adf7fd2"}'></script>
+</body>
+</html>

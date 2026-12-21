@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snore Recorder Online: Free, in Your Browser · Snorly</title>
+<meta name="description" content="Free online snore recorder for a quick test or a nap. Leave this page open by the bed and it keeps only the loud moments to play back. Nothing is uploaded.">
+<link rel="canonical" href="https://snorly.app/snore-recorder/">
+<link rel="alternate" hreflang="en" href="https://snorly.app/snore-recorder/">
+<link rel="alternate" hreflang="x-default" href="https://snorly.app/snore-recorder/">
+<meta name="apple-itunes-app" content="app-id=6743162754, app-argument=https://snorly.app/snore-recorder/">
+<meta name="theme-color" content="#1a1a1c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Snorly">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Snore Recorder Online: Free, in Your Browser">
+<meta property="og:description" content="Free online snore recorder for a quick test or a nap. Leave this page open by the bed and it keeps only the loud moments to play back. Nothing is uploaded.">
+<meta property="og:url" content="https://snorly.app/snore-recorder/">
+<meta property="og:image" content="https://snorly.app/assets/img/og-home.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/img/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Snorly" href="/feed.xml">
+
+<style>@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-400-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-500-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-600-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-var-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-var-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://snorly.app/#organization","name":"Snorly","url":"https://snorly.app/","logo":{"@type":"ImageObject","url":"https://snorly.app/assets/img/icon-512.png","width":512,"height":512},"sameAs":["https://apps.apple.com/app/id6743162754"],"email":"hello@builtfor.app"},{"@type":"WebSite","@id":"https://snorly.app/#website","name":"Snorly","url":"https://snorly.app/","inLanguage":"en","publisher":{"@id":"https://snorly.app/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Snorly","item":"https://snorly.app/"},{"@type":"ListItem","position":2,"name":"Snore Recorder Online: Free, in Your Browser","item":"https://snorly.app/snore-recorder/"}]},{"@type":"WebPage","@id":"https://snorly.app/snore-recorder/#webpage","url":"https://snorly.app/snore-recorder/","name":"Snore Recorder Online: Free, in Your Browser","description":"Free online snore recorder for a quick test or a nap. Leave this page open by the bed and it keeps only the loud moments to play back. Nothing is uploaded.","inLanguage":"en","isPartOf":{"@id":"https://snorly.app/#website"},"dateModified":"2026-12-17","author":{"@type":"Person","@id":"https://snorly.app/#author","name":"Mikhail Manev","url":"https://snorly.app/author/mikhail-manev/","jobTitle":"Developer of Snorly","worksFor":{"@id":"https://snorly.app/#organization"}},"publisher":{"@id":"https://snorly.app/#organization"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="/" aria-label="Snorly"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2"/></filter>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#1c1c1f"/>
+  <g stroke-width="3.2" stroke-linecap="round" fill="none">
+    <g filter="url(#g)" opacity=".7">
+      <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e"/>
+      <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000"/>
+      <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661"/>
+    </g>
+    <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e" stroke-dasharray="3 3.1"/>
+    <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000" stroke-dasharray="3 3.1"/>
+    <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661" stroke-dasharray="3 3.1"/>
+    <path d="M6 32 A26 26 0 0 1 32 6" stroke="#2a3a2e" stroke-dasharray="3 3.1"/>
+  </g>
+  <circle cx="32" cy="32" r="7" fill="#ff3a3a"/>
+  <circle cx="32" cy="32" r="9" fill="#ff3a3a" opacity=".35" filter="url(#g)"/>
+</svg>
+<span>Snorly</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/blog/">Blog</a>
+<a class="hide-m" href="/snore-score/">Snore Score</a>
+<a class="hide-m" href="/vs/snorelab/">vs SnoreLab</a>
+<details class="lang"><summary aria-label="Language: English">EN</summary><ul><li><a href="/snore-recorder/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/th/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+<a class="btn btn-led" href="https://apps.apple.com/app/apple-store/id6743162754?pt=123192429&ct=page&mt=8" rel="noopener">Get the app</a>
+</nav></div></header>
+<main id="main">
+<article>
+<header class="article-head prose"><h1>Snore Recorder Online: Free, in Your Browser</h1></header>
+<div class="prose"><p class="lead">Press Start, put your phone or laptop by the bed, and play back the loud moments when you wake up. The audio stays on this device.</p>
+<section id="snore-recorder" class="tile-lg" aria-label="Snore recorder">
+<noscript><b>This recorder needs JavaScript. Turn it on in your browser settings and reload the page.</b></noscript>
+<div class="sr-panel" data-show="idle asking">
+<b class="sr-error" data-el="error" hidden></b>
+<div class="sr-actions"><button class="btn btn-led" type="button" data-el="start">Start recording</button><button class="btn" type="button" data-el="cancel" data-show="asking" hidden>Cancel</button></div>
+<fieldset class="sr-choice"><legend>Sensitivity</legend><label><input type="radio" name="sr-sensitivity" value="16"><span>Low</span></label><label><input type="radio" name="sr-sensitivity" value="10" checked><span>Normal</span></label><label><input type="radio" name="sr-sensitivity" value="6"><span>High</span></label></fieldset>
+<small>Keep the screen on and this page open. Closing it deletes the recording.</small>
+</div>
+<div class="sr-panel" data-show="recording" hidden>
+<div class="sr-live"><span class="led-dot red"></span><span class="clock" data-el="clock">0:00</span></div>
+<div class="sr-meter" aria-hidden="true"><i data-el="meter"></i></div>
+<span class="sr-count" data-el="count"></span>
+<small data-el="awake" hidden>Your screen may turn off, and that stops the recording. Set auto-lock or sleep to Never until you press Stop.</small>
+<button class="btn btn-led" type="button" data-el="stop">Stop</button>
+</div>
+<dl class="sr-figures" data-show="result" data-el="figures" tabindex="-1" hidden><div><dt>Time recorded</dt><dd data-el="total"></dd></div><div><dt>Loud moments</dt><dd data-el="moments"></dd></div><div><dt>Loudest, above the room</dt><dd data-el="loudest"></dd></div></dl>
+<div class="board" data-show="recording result" hidden>
+<div class="matrix" data-el="matrix" role="img" aria-label="Loudness over time"></div>
+<div class="axis" data-el="axis"><span></span><span></span><span></span></div>
+<div class="legend"><span class="q">Quiet</span><span class="l">Loud moment</span></div>
+</div>
+<div class="sr-results" data-show="result" hidden>
+<span class="sr-note" data-el="note" hidden></span>
+<div class="stack" data-el="list"></div>
+<div class="sr-actions"><button class="btn" type="button" data-el="more" hidden></button><button class="btn" type="button" data-el="again">New recording</button></div>
+</div>
+<span class="sr-status" data-el="status" role="status"></span>
+<template data-el="row"><div class="clip"><button class="play" type="button"><svg class="sr-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l12 8-12 8z"/></svg><svg class="sr-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><div class="sr-about"><b></b><small></small></div><div class="sr-tools"><a class="btn" download>Download</a><button class="btn" type="button">Delete</button></div></div></template>
+</section><style>
+#snore-recorder { padding: clamp(1.2rem, 4vw, 2rem); margin: 1.6rem 0 0; display: grid; gap: 1.4rem; }
+#snore-recorder [hidden] { display: none !important; }
+#snore-recorder .sr-panel { display: grid; gap: 1.2rem; justify-items: center; text-align: center; }
+#snore-recorder .sr-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; }
+#snore-recorder .btn:disabled { opacity: 0.6; cursor: default; transform: none; }
+#snore-recorder .sr-error { color: var(--amber); font-weight: 500; }
+#snore-recorder .sr-choice { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; }
+#snore-recorder .sr-choice legend { font-size: 0.95rem; color: var(--text-2); margin: 0 auto 0.5rem; padding: 0; }
+#snore-recorder .sr-choice label { position: relative; cursor: pointer; }
+#snore-recorder .sr-choice input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#snore-recorder .sr-choice span { display: grid; place-items: center; min-height: 44px; min-width: 5.4rem; padding: 0 1rem; border-radius: var(--r-btn); color: var(--text-2); font-weight: 500; }
+#snore-recorder .sr-choice input:checked + span { color: var(--led); box-shadow: var(--concave); }
+#snore-recorder .sr-choice input:focus-visible + span { outline: 2px solid var(--led); outline-offset: 2px; }
+#snore-recorder .sr-live { display: flex; align-items: center; gap: 0.6rem; }
+#snore-recorder .sr-live .clock { font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1.1; }
+#snore-recorder .sr-meter { width: min(100%, 340px); height: 12px; border-radius: 6px; overflow: hidden; box-shadow: var(--concave); }
+#snore-recorder .sr-meter i { display: block; height: 100%; background: var(--quiet); transform: scaleX(0); transform-origin: left; transition: transform 0.1s linear; }
+#snore-recorder .sr-meter i.l { background: var(--light); }
+#snore-recorder .sr-count { font-family: var(--mono); }
+#snore-recorder .matrix { grid-template-columns: repeat(48, minmax(0, 1fr)); gap: clamp(1px, 0.4vw, 3px); }
+#snore-recorder .matrix i { animation: none; }
+#snore-recorder[data-state="result"] .matrix i.l { cursor: pointer; }
+#snore-recorder .sr-figures { margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: center; outline: none; }
+#snore-recorder .sr-figures div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+#snore-recorder .sr-figures dt { font-size: 0.85rem; line-height: 1.35; color: var(--text-2); }
+#snore-recorder .sr-figures dd { margin: 0; font: 600 clamp(1.3rem, 5vw, 1.9rem) var(--mono); color: #fff; white-space: nowrap; }
+#snore-recorder .sr-results { display: grid; gap: 1.2rem; }
+#snore-recorder .sr-note { display: block; font-size: 0.95rem; color: var(--amber); }
+#snore-recorder .clip .play { border: 0; padding: 0; cursor: pointer; }
+#snore-recorder .clip:not(.on) .sr-pause, #snore-recorder .clip.on .sr-play { display: none; }
+#snore-recorder .clip.on .play { color: var(--led); box-shadow: var(--concave); }
+#snore-recorder .clip .sr-pause { margin-left: 0; }
+#snore-recorder .clip b { display: block; white-space: normal; }
+#snore-recorder .clip small { display: block; }
+#snore-recorder .sr-tools { display: flex; gap: 0.6rem; }
+#snore-recorder .sr-tools .btn { min-height: 44px; padding: 0.4em 0.9em; font-size: 0.9rem; }
+#snore-recorder .sr-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 600px) { #snore-recorder .clip { grid-template-columns: 44px 1fr; } #snore-recorder .sr-tools { grid-column: 1 / -1; } #snore-recorder .sr-tools .btn { flex: 1; } }
+.sr-product { align-items: center; gap: 2rem; margin-top: 3.5rem; }
+.sr-product h2 { margin: 0 0 0.6em; }
+.sr-product .phone { max-width: 250px; border-radius: 34px; padding: 8px; }
+.sr-product .phone img { border-radius: 27px; }
+</style><script>
+(() => {
+  // ---------- calculations ----------
+  // One level is stored for every 100 ms of the recording, so a position in a list is also a time.
+  const PER_SECOND = 10;
+  const SILENCE = -100; // dBFS, what a muted microphone delivers
+
+  // Loudness of a piece of audio in dBFS, without the constant offset some microphones add.
+  function levelDb(samples) {
+    let sum = 0, squares = 0;
+    for (const v of samples) { sum += v; squares += v * v; }
+    const mean = sum / samples.length;
+    return 10 * Math.log10(Math.max(1e-10, squares / samples.length - mean * mean));
+  }
+
+  // The room's own noise: the level that 20% of the readings stay under.
+  function roomDb(levels) {
+    const heard = levels.filter(v => v > SILENCE).sort((a, b) => a - b);
+    return heard.length ? heard[Math.floor(heard.length * 0.2)] : SILENCE;
+  }
+
+  // How far the sound rose above the room for at least 300 ms in total.
+  function heldAbove(levels, room) {
+    const top = levels.filter(v => v > SILENCE).sort((a, b) => b - a);
+    return top.length >= 3 ? Math.max(0, top[2] - room) : 0;
+  }
+
+  // Peak of each bar. A bar with no reading at all stays undefined.
+  function barPeaks(timeline, length, count) {
+    const width = length / count;
+    return Array.from({ length: count }, (_, i) => {
+      const from = Math.floor(i * width), to = Math.max(from + 1, Math.ceil((i + 1) * width));
+      let peak;
+      for (let k = from; k < to; k++) if (timeline[k] !== undefined && !(timeline[k] <= peak)) peak = timeline[k];
+      return peak;
+    });
+  }
+
+  function duration(units) {
+    const s = Math.round(units / PER_SECOND), pad = n => String(n).padStart(2, '0');
+    const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
+    return (h ? h + ':' + pad(m) : m) + ':' + pad(s % 60);
+  }
+
+  // ---------- page ----------
+  const BARS = 48, ROOM_WINDOW = 60 * PER_SECOND, GAP = 5 * PER_SECOND, FIRST_ROWS = 10;
+  const root = document.getElementById('snore-recorder');
+  const el = Object.fromEntries([...root.querySelectorAll('[data-el]')].map(n => [n.dataset.el, n]));
+  const bars = Array.from({ length: BARS }, () => el.matrix.appendChild(document.createElement('i')));
+  const player = new Audio();
+  let state = 'idle';
+  let request = 0;   // the permission request that still counts
+  let s = null;      // the current recording
+  let playing = null;
+  let showAll = false;
+
+  function show(next, message) {
+    state = root.dataset.state = next;
+    for (const n of root.querySelectorAll('[data-show]')) n.hidden = !n.dataset.show.split(' ').includes(next);
+    el.start.disabled = next === 'asking';
+    el.start.textContent = next === 'asking' ? 'Allow the microphone' : 'Start recording';
+    el.status.textContent = message || '';
+  }
+
+  function fail(message) {
+    show('idle', message);
+    el.error.textContent = message;
+    el.error.hidden = false;
+    el.start.focus();
+  }
+
+  const count = n => n + (n === 1 ? ' loud moment' : ' loud moments');
+  const clockTime = at => new Date(s.startedAt + at * 1000 / PER_SECOND).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit', second: '2-digit' });
+  const shortTime = at => new Date(s.startedAt + at * 1000 / PER_SECOND).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+
+  // ---------- start ----------
+  const ERRORS = {
+    NotAllowedError: 'The microphone is blocked. Allow it for this page in your browser settings, then press Start again.',
+    NotFoundError: 'No microphone was found. Connect one, then press Start again.',
+    NotReadableError: 'Another app is using the microphone. Close it, then press Start again.',
+  };
+  ERRORS.SecurityError = ERRORS.NotAllowedError;
+  ERRORS.AbortError = ERRORS.NotReadableError;
+
+  async function start() {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder || !AudioCtx) {
+      return fail('This browser cannot record sound. Open this page in an up-to-date Safari, Chrome, Firefox or Edge.');
+    }
+    const mine = ++request;
+    const ctx = new AudioCtx(); // created inside the tap, or Safari keeps it suspended
+    ctx.resume();
+    el.error.hidden = true;
+    show('asking', 'Allow the microphone in your browser.');
+    el.cancel.focus();
+    let stream;
+    try {
+      // Preferences, not "exact": noise suppression can erase snoring, but a microphone without these settings must still work.
+      stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+      if (mine !== request) throw new Error('cancelled');
+      record(ctx, stream);
+    } catch (error) {
+      if (stream) stream.getTracks().forEach(t => t.stop());
+      ctx.close();
+      if (mine !== request) return;
+      if (s) s.stopTicks();
+      s = null;
+      fail(ERRORS[error.name] || 'The recording could not start. Reload the page and try again.');
+    }
+  }
+
+  function cancel() {
+    request++;
+    show('idle', 'Cancelled.');
+    el.start.focus();
+  }
+
+  function pickType() {
+    if (!MediaRecorder.isTypeSupported) return 'audio/mp4'; // older Safari
+    return ['audio/mp4;codecs=mp4a.40.2', 'audio/mp4', 'audio/webm'].find(t => MediaRecorder.isTypeSupported(t));
+  }
+
+  function record(ctx, stream) {
+    ctx.resume();
+    const analyser = ctx.createAnalyser();
+    analyser.fftSize = 32768;
+    ctx.createMediaStreamSource(stream).connect(analyser); // not connected to the speakers
+    const now = Date.now();
+    s = {
+      ctx, stream, analyser, track: stream.getAudioTracks()[0], type: pickType(),
+      threshold: Number(root.querySelector('input:checked').value),
+      samples: new Float32Array(analyser.fftSize),
+      startedAt: now, audioAt: ctx.currentTime,
+      index: -1,         // last position that was measured
+      recent: [], room: SILENCE, heard: false,
+      timeline: [],      // dB above the room for every position, holes where nothing was measured
+      gaps: [], clips: [], slice: null,
+      best: null,        // loudest slice that stayed under the threshold
+      saved: Promise.resolve(), drawnAt: 0, ending: false, lock: null, stopTicks() {},
+    };
+    openSlice(0);
+    s.track.addEventListener('ended', () => finish('The microphone was disconnected, so the recording stopped early.'));
+    s.stopTicks = startTicks(tick);
+    el.meter.style.transform = 'scaleX(0)';
+    show('recording', 'Recording.');
+    draw();
+    el.stop.focus();
+    keepAwake();
+  }
+
+  // A worker keeps its timer running when the browser tab is in the background.
+  function startTicks(run) {
+    try {
+      const url = URL.createObjectURL(new Blob(['setInterval(() => postMessage(0), 100)']));
+      const worker = new Worker(url);
+      URL.revokeObjectURL(url);
+      worker.onmessage = run;
+      return () => worker.terminate();
+    } catch {
+      const id = setInterval(run, 100);
+      return () => clearInterval(id);
+    }
+  }
+
+  // ---------- measuring ----------
+  const position = () => Math.floor((Date.now() - s.startedAt) * PER_SECOND / 1000);
+
+  function tick() {
+    if (!s || s.ending) return;
+    const now = position();
+    el.clock.textContent = duration(now);
+    const fresh = s.ctx.currentTime - s.audioAt;
+    if (now <= s.index || fresh < 0.05 || s.track.muted) return;
+    s.audioAt = s.ctx.currentTime;
+    if (now - s.index > GAP) {
+      closeSlice();
+      s.gaps.push([s.index + 1, now]);
+      s.index = now - 1;
+      openSlice(now);
+    }
+    if (now < 5) return; // microphones often start with a click or a fade-in
+    s.analyser.getFloatTimeDomainData(s.samples);
+    const db = levelDb(s.samples.subarray(-Math.min(s.samples.length, Math.ceil(fresh * s.ctx.sampleRate))));
+    s.heard = s.heard || db > SILENCE;
+    for (let i = s.index + 1; i <= now; i++) {
+      s.slice.levels[i - s.slice.from] = db;
+      s.recent.push(db);
+    }
+    s.recent = s.recent.slice(-ROOM_WINDOW);
+    s.room = roomDb(s.recent);
+    s.index = now;
+    const above = Math.max(0, db - s.room), loud = above >= s.threshold;
+    if (loud) s.slice.loudAt = now;
+    el.meter.style.transform = 'scaleX(' + Math.min(1, above / 40) + ')';
+    el.meter.className = loud ? 'l' : 'q';
+
+    // About 10 seconds per slice, longer while the sound keeps coming back, never over a minute.
+    const age = now - s.slice.from;
+    if (age >= 60 * PER_SECOND || (age >= 10 * PER_SECOND && now - s.slice.loudAt >= 3 * PER_SECOND)) {
+      closeSlice();
+      openSlice(now + 1);
+    }
+    if (now - s.drawnAt >= PER_SECOND) draw();
+  }
+
+  // Every slice is its own finished recording: timed chunks of one recording do not play on their own.
+  function openSlice(from) {
+    const recorder = new MediaRecorder(s.stream, { audioBitsPerSecond: 64000, ...(s.type && { mimeType: s.type }) });
+    const slice = s.slice = { from, levels: [], loudAt: -Infinity, recorder, chunks: [] };
+    recorder.ondataavailable = e => { if (e.data && e.data.size) slice.chunks.push(e.data); };
+    recorder.onerror = () => finish('The browser stopped the recording early.');
+    slice.stopped = new Promise(done => { recorder.onstop = done; });
+    recorder.start();
+  }
+
+  function measureSlice() {
+    s.slice.levels.forEach((db, i) => { s.timeline[s.slice.from + i] = Math.max(0, db - s.room); });
+  }
+
+  function closeSlice() {
+    measureSlice();
+    const session = s, { slice, room, threshold } = s;
+    const above = heldAbove(slice.levels, room);
+    const clip = { from: slice.from, to: slice.from + slice.levels.length, above };
+    // Playback starts one second before the sound.
+    const onset = slice.levels.findIndex(db => db - room >= Math.min(above, threshold));
+    clip.lead = Math.max(0, onset / PER_SECOND - 1);
+    const saved = slice.stopped.then(() => {
+      if (!slice.chunks.length || !slice.levels.length) return;
+      clip.blob = new Blob(slice.chunks, { type: slice.recorder.mimeType || slice.chunks[0].type });
+      if (above >= threshold) session.clips.push(clip);
+      else if (!session.best || above > session.best.above) session.best = clip;
+    });
+    s.saved = Promise.all([s.saved, saved]).then(() => {});
+    if (slice.recorder.state !== 'inactive') slice.recorder.stop();
+  }
+
+  // ---------- screen ----------
+  async function keepAwake() {
+    const session = s;
+    let lock = null;
+    try { lock = await navigator.wakeLock.request('screen'); } catch { /* not supported, or refused on low battery */ }
+    if (session !== s || state !== 'recording') return lock && lock.release();
+    session.lock = lock;
+    el.awake.hidden = Boolean(lock);
+    if (lock) lock.addEventListener('release', () => { if (session.lock === lock && document.visibilityState === 'visible') el.awake.hidden = false; });
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (state !== 'recording' || document.visibilityState !== 'visible') return;
+    s.ctx.resume();
+    keepAwake();
+  });
+
+  // ---------- stop ----------
+  async function finish(note) {
+    if (state !== 'recording' || s.ending) return;
+    s.ending = true;
+    s.stopTicks();
+    const now = position();
+    if (now - s.index > GAP) s.gaps.push([s.index + 1, now]);
+    s.length = now - s.index > GAP ? now : s.index + 1;
+    closeSlice();
+    await Promise.race([s.saved, new Promise(done => setTimeout(done, 3000))]);
+    s.stream.getTracks().forEach(t => t.stop());
+    s.ctx.close();
+    if (s.lock) s.lock.release();
+
+    if (!s.clips.length && s.best && s.heard) {
+      s.best.faint = true;
+      s.clips.push(s.best);
+    }
+    s.best = null;
+    s.clips.sort((a, b) => b.above - a.above);
+    for (const clip of s.clips) clip.url = URL.createObjectURL(clip.blob);
+
+    const notes = note ? [note] : [];
+    if (!s.heard) notes.push('The microphone sent no sound. Check that it is not muted, then record again.');
+    else if (s.clips.length && s.clips[0].faint) notes.push('Nothing rose clearly above the room. Move the microphone closer' + (s.threshold > 6 ? ' or set Sensitivity to High.' : '.'));
+    if (s.gaps.length) {
+      const missed = s.gaps.slice(0, 3).map(([a, b]) => clockTime(a) + ' to ' + clockTime(b)).join(', ') + (s.gaps.length > 3 ? ' and ' + (s.gaps.length - 3) + ' more' : '');
+      notes.push('Not recorded: ' + missed + '. The screen was locked or the microphone was interrupted.');
+    }
+    el.note.textContent = notes.join(' ');
+    el.note.hidden = !notes.length;
+    showAll = false;
+    show('result', 'Recording finished. ' + count(loudClips().length) + '.');
+    draw();
+    el.figures.focus();
+  }
+
+  // ---------- drawing ----------
+  const loudClips = () => s.clips.filter(c => !c.faint);
+
+  function draw() {
+    const live = state === 'recording';
+    if (live) { measureSlice(); s.drawnAt = s.index; }
+    // While recording the board fills from the left, then compresses once it is full.
+    const length = live ? Math.max(s.index + 1, BARS * PER_SECOND) : s.length;
+    const kept = loudClips().map(c => [c.from, c.to]);
+    const sliceIsLoud = live && heldAbove(s.slice.levels, s.room) >= s.threshold;
+    if (sliceIsLoud) kept.push([s.slice.from, s.index + 1]);
+    barPeaks(s.timeline, length, BARS).forEach((peak, i) => {
+      const from = i * length / BARS, to = from + length / BARS;
+      bars[i].className = kept.some(([a, b]) => a < to && b > from) ? 'l' : 'q';
+      bars[i].style.setProperty('--h', peak === undefined ? 0 : Math.round(8 + Math.min(1, peak / 40) * 92));
+    });
+    const label = length < 600 * PER_SECOND ? clockTime : shortTime;
+    [0, length / 2, length].forEach((at, i) => { el.axis.children[i].textContent = label(at); });
+    if (live) {
+      el.count.textContent = count(s.clips.length + (sliceIsLoud ? 1 : 0));
+      return;
+    }
+    const loud = loudClips();
+    el.total.textContent = duration(s.gaps.reduce((left, [a, b]) => left - (b - a), s.length));
+    el.moments.textContent = loud.length;
+    el.loudest.textContent = s.clips.length ? Math.round(s.clips[0].above) + ' dB' : '–';
+    el.list.replaceChildren(...s.clips.slice(0, showAll ? Infinity : FIRST_ROWS).map(row));
+    el.more.hidden = showAll || s.clips.length <= FIRST_ROWS;
+    el.more.textContent = 'Show all ' + s.clips.length;
+  }
+
+  const about = clip => duration(clip.to - clip.from) + ' · ' + Math.round(clip.above) + ' dB above the room';
+
+  function row(clip) {
+    const node = el.row.content.firstElementChild.cloneNode(true);
+    const [play, remove] = node.querySelectorAll('button'), save = node.querySelector('a'), time = clockTime(clip.from);
+    node.querySelector('b').textContent = clip.faint ? 'Loudest moment, close to room level' : time;
+    node.querySelector('small').textContent = about(clip);
+    play.onclick = () => toggle(clip);
+    save.href = clip.url;
+    save.download = 'snore-recorder-' + fileTime(clip) + '.' + extension(clip.blob.type);
+    save.setAttribute('aria-label', 'Download ' + time);
+    remove.setAttribute('aria-label', 'Delete ' + time);
+    remove.onclick = () => {
+      if (clip === playing) stopPlayback();
+      URL.revokeObjectURL(clip.url);
+      s.clips = s.clips.filter(c => c !== clip);
+      draw();
+      el.status.textContent = 'Clip deleted.';
+      (el.list.querySelector('button') || el.again).focus();
+    };
+    clip.node = node;
+    mark(clip, clip === playing && !player.paused);
+    return node;
+  }
+
+  function fileTime(clip) {
+    const d = new Date(s.startedAt + clip.from * 1000 / PER_SECOND), pad = n => String(n).padStart(2, '0');
+    return [d.getFullYear(), pad(d.getMonth() + 1), pad(d.getDate()), pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds())].join('-');
+  }
+  const extension = type => type.includes('mp4') ? 'm4a' : type.includes('ogg') ? 'ogg' : 'webm';
+
+  // ---------- playback ----------
+  function mark(clip, on) {
+    clip.node.classList.toggle('on', on);
+    clip.node.querySelector('.play').setAttribute('aria-label', (on ? 'Pause ' : 'Play ') + clockTime(clip.from));
+  }
+
+  function stopPlayback() {
+    player.pause();
+    if (playing) {
+      mark(playing, false);
+      playing.node.querySelector('small').textContent = about(playing);
+    }
+    playing = null;
+  }
+
+  function toggle(clip) {
+    if (clip === playing && !player.paused) {
+      player.pause();
+      return mark(clip, false);
+    }
+    if (clip !== playing) {
+      stopPlayback();
+      playing = clip;
+      player.src = clip.url;
+      player.currentTime = clip.lead;
+    }
+    mark(clip, true);
+    player.play().catch(error => {
+      if (error.name === 'AbortError' || playing !== clip) return;
+      stopPlayback();
+      clip.node.querySelector('small').textContent = 'This browser could not play the clip. Download it instead.';
+    });
+  }
+  player.onended = stopPlayback;
+  player.ontimeupdate = () => {
+    if (playing) playing.node.querySelector('small').textContent = duration(player.currentTime * PER_SECOND) + ' / ' + about(playing);
+  };
+
+  el.matrix.onclick = e => {
+    const at = bars.indexOf(e.target);
+    if (state !== 'result' || at < 0) return;
+    const from = at * s.length / BARS, to = from + s.length / BARS;
+    const clip = s.clips.find(c => c.from < to && c.to > from); // sorted, so this is the loudest one in the bar
+    if (!clip) return;
+    if (!clip.node) { showAll = true; draw(); }
+    toggle(clip);
+    clip.node.scrollIntoView({ block: 'nearest' });
+  };
+
+  // ---------- buttons ----------
+  el.start.onclick = start;
+  el.cancel.onclick = cancel;
+  el.stop.onclick = () => finish();
+  el.more.onclick = () => { showAll = true; draw(); };
+  el.again.onclick = () => {
+    if (s.clips.length && !confirm('Start over? The clips on this page will be deleted.')) return;
+    stopPlayback();
+    s.clips.forEach(c => URL.revokeObjectURL(c.url));
+    s = null;
+    show('idle');
+    el.start.focus();
+  };
+  window.addEventListener('beforeunload', e => { if (state === 'recording' || (s && s.clips.length)) e.preventDefault(); });
+})();
+</script><section class="sr-product grid grid-2">
+<div><h2>Catch a whole night of snoring with the screen locked</h2><p>Snorly listens all night on your iPhone, keeps the snoring as clips and gives the night a score from 0 to 100. Free every night, no account.</p><a class="btn btn-led" href="/">See Snorly</a></div>
+<div class="phone"><img src="/assets/img/screens/history-540.webp" width="540" height="1174" alt="Snorly history screen with a night score of 92, 2 hours 15 minutes of snoring and a loudness timeline from 9 PM to 5 AM" loading="lazy" decoding="async"></div>
+</section><h2>Questions</h2>
+<h3>Can I leave it recording all night?</h3>
+<p>Yes, there is no time limit. Plug the device in and leave it on the nightstand, not in the bed or under a pillow, with this page in front. A phone browser stops listening when the screen locks, so to record with a locked iPhone, use <a href="/">Snorly</a>.</p>
+<h3>What is the best way to record snoring?</h3>
+<p>Put the phone or laptop 0.5 to 1 m from your head, level with the mattress, with any fan on the far side of the room. Record more than one night, because snoring changes with alcohol, a blocked nose and sleeping position. The full setup is in <a href="/blog/how-to-record-yourself-snoring/">how to record yourself snoring</a>.</p>
+<h3>Is there a free app that can record snoring?</h3>
+<p>Yes, several. On iPhone, our app Snorly saves your snoring clips and plays them back without payment. The <a href="/free-snoring-app/">free snoring app comparison</a> shows what SnoreLab and others let you hear without paying.</p>
+<h2>Read next</h2>
+<ul class="card-list">
+<li><a class="card" href="/blog/what-does-snoring-sound-like/"><b>What does snoring sound like?</b><span>Compare your clips with real recordings of light, moderate and severe snoring.</span></a></li>
+<li><a class="card" href="/snore-detection-app/"><b>Snore detection app for iPhone</b><span>How an app tells snoring from other sounds in the room, and how accurate it is.</span></a></li>
+<li><a class="card" href="/snore-analyzer/"><b>Snore analyzer</b><span>Already have a recording? Find the snoring in it and play each episode.</span></a></li>
+<li><a class="card" href="/snore-score/"><b>What is a snore score?</b><span>How a night of audio becomes one number, and what counts as loud in decibels.</span></a></li>
+</ul>
+<p class="disclaimer">Snorly is a snore recorder and tracker, not a medical device. It does not diagnose sleep apnea or any other condition. If you notice pauses in breathing, gasping or daytime sleepiness, talk to a doctor.</p></div>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div><a class="logo" href="/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2"/></filter>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#1c1c1f"/>
+  <g stroke-width="3.2" stroke-linecap="round" fill="none">
+    <g filter="url(#g)" opacity=".7">
+      <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e"/>
+      <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000"/>
+      <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661"/>
+    </g>
+    <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e" stroke-dasharray="3 3.1"/>
+    <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000" stroke-dasharray="3 3.1"/>
+    <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661" stroke-dasharray="3 3.1"/>
+    <path d="M6 32 A26 26 0 0 1 32 6" stroke="#2a3a2e" stroke-dasharray="3 3.1"/>
+  </g>
+  <circle cx="32" cy="32" r="7" fill="#ff3a3a"/>
+  <circle cx="32" cy="32" r="9" fill="#ff3a3a" opacity=".35" filter="url(#g)"/>
+</svg>
+<span>Snorly</span></a><p class="small" style="margin-top:.8rem;max-width:34ch">Snore recorder for iPhone. Snore Tracker &amp; Recorder App.</p>
+<p><a class="btn" href="https://apps.apple.com/app/apple-store/id6743162754?pt=123192429&ct=page&mt=8" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.8C6.1 6.9 4.5 7.9 3.6 9.5c-1.9 3.3-.5 8.1 1.4 10.8.9 1.3 2 2.8 3.4 2.7 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9c1.5 0 2.4-1.3 3.3-2.6 1-1.5 1.5-3 1.5-3.1-.1 0-2.8-1.1-2.8-4.7zM14 5.2c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a></p></div>
+<div><p class="foot-h">Learn</p><ul><li><a href="/blog/how-to-stop-snoring/">How to stop snoring: 9 fixes ranked by evidence</a></li><li><a href="/blog/how-to-know-if-you-snore/">How to tell if you snore when you sleep alone</a></li><li><a href="/blog/why-do-i-snore/">Why do I snore? Find your cause in 5 nights</a></li><li><a href="/blog/snoring-vs-sleep-apnea/">Snoring vs Sleep Apnea: The Difference on a Recording</a></li><li><a href="/blog/how-to-record-yourself-snoring/">How to Record Yourself Snoring on iPhone: Memos vs App</a></li><li><a href="/blog/">Blog</a></li></ul></div>
+<div><p class="foot-h">Product</p><ul><li><a href="/snore-score/">Snore Score</a></li><li><a href="/vs/snorelab/">vs SnoreLab</a></li><li><a href="/free-snoring-app/">Free plan</a></li><li><a href="/snore-detection-app/">Snore detection</a></li><li><a href="/snoring-statistics/">Snoring statistics</a></li><li><a href="/support/">Support</a></li><li><a href="/author/mikhail-manev/">About the author</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="https://pressurepal.app/" rel="noopener">More apps</a></li></ul></div>
+<div class="legal"><p>Snorly is a snore recorder and tracker, not a medical device. It does not diagnose sleep apnea or any other condition. If you notice pauses in breathing, gasping or daytime sleepiness, talk to a doctor.</p><p>© 2026 Snorly · <a href="https://builtfor.app/">BuiltFor</a> · <a href="mailto:hello@builtfor.app">hello@builtfor.app</a></p></div>
+</div></footer>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b334486ee597442d98d67a2e1adf7fd2"}'></script>
+</body>
+</html>
