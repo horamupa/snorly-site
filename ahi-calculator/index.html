@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AHI Calculator: Sleep Apnea Score and Normal Range · Snorly</title>
+<meta name="description" content="AHI calculator for sleep study and CPAP numbers: enter apneas, hypopneas and hours slept, or a known AHI, to see your range and what is typical.">
+<link rel="canonical" href="https://snorly.app/ahi-calculator/">
+<link rel="alternate" hreflang="en" href="https://snorly.app/ahi-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://snorly.app/ahi-calculator/">
+<meta name="apple-itunes-app" content="app-id=6743162754, app-argument=https://snorly.app/ahi-calculator/">
+<meta name="theme-color" content="#1a1a1c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Snorly">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="AHI Calculator: Sleep Apnea Score and Normal Range">
+<meta property="og:description" content="AHI calculator for sleep study and CPAP numbers: enter apneas, hypopneas and hours slept, or a known AHI, to see your range and what is typical.">
+<meta property="og:url" content="https://snorly.app/ahi-calculator/">
+<meta property="og:image" content="https://snorly.app/assets/img/og-home.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/img/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Snorly" href="/feed.xml">
+
+<style>@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-400-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-500-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-600-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/ibm-plex-mono-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-var-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-var-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://snorly.app/#organization","name":"Snorly","url":"https://snorly.app/","logo":{"@type":"ImageObject","url":"https://snorly.app/assets/img/icon-512.png","width":512,"height":512},"sameAs":["https://apps.apple.com/app/id6743162754"],"email":"hello@builtfor.app"},{"@type":"WebSite","@id":"https://snorly.app/#website","name":"Snorly","url":"https://snorly.app/","inLanguage":"en","publisher":{"@id":"https://snorly.app/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Snorly","item":"https://snorly.app/"},{"@type":"ListItem","position":2,"name":"AHI Calculator: Sleep Apnea Score and Normal Range","item":"https://snorly.app/ahi-calculator/"}]},{"@type":"WebPage","@id":"https://snorly.app/ahi-calculator/#webpage","url":"https://snorly.app/ahi-calculator/","name":"AHI Calculator: Sleep Apnea Score and Normal Range","description":"AHI calculator for sleep study and CPAP numbers: enter apneas, hypopneas and hours slept, or a known AHI, to see your range and what is typical.","inLanguage":"en","isPartOf":{"@id":"https://snorly.app/#website"},"dateModified":"2026-12-27","author":{"@type":"Person","@id":"https://snorly.app/#author","name":"Mikhail Manev","url":"https://snorly.app/author/mikhail-manev/","jobTitle":"Developer of Snorly","worksFor":{"@id":"https://snorly.app/#organization"}},"publisher":{"@id":"https://snorly.app/#organization"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="/" aria-label="Snorly"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2"/></filter>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#1c1c1f"/>
+  <g stroke-width="3.2" stroke-linecap="round" fill="none">
+    <g filter="url(#g)" opacity=".7">
+      <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e"/>
+      <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000"/>
+      <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661"/>
+    </g>
+    <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e" stroke-dasharray="3 3.1"/>
+    <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000" stroke-dasharray="3 3.1"/>
+    <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661" stroke-dasharray="3 3.1"/>
+    <path d="M6 32 A26 26 0 0 1 32 6" stroke="#2a3a2e" stroke-dasharray="3 3.1"/>
+  </g>
+  <circle cx="32" cy="32" r="7" fill="#ff3a3a"/>
+  <circle cx="32" cy="32" r="9" fill="#ff3a3a" opacity=".35" filter="url(#g)"/>
+</svg>
+<span>Snorly</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/blog/">Blog</a>
+<a class="hide-m" href="/snore-score/">Snore Score</a>
+<a class="hide-m" href="/vs/snorelab/">vs SnoreLab</a>
+<details class="lang"><summary aria-label="Language: English">EN</summary><ul><li><a href="/ahi-calculator/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/th/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+<a class="btn btn-led" href="https://apps.apple.com/app/apple-store/id6743162754?pt=123192429&ct=page&mt=8" rel="noopener">Get the app</a>
+</nav></div></header>
+<main id="main">
+<article>
+<header class="article-head prose"><h1>AHI Calculator: Sleep Apnea Score and Normal Range</h1></header>
+<div class="prose"><p class="lead">The apnea-hypopnea index (AHI) is the number of apneas and hypopneas per hour of sleep; under 5 is normal for adults.</p>
+<section id="ahi-calc" class="tile-lg" aria-label="AHI calculator">
+<form class="ah-form" data-el="form" autocomplete="off" novalidate>
+<div class="ah-opts" role="radiogroup" aria-label="What you have"><label><input type="radio" name="mode" value="count" checked><span>Count events</span></label><label><input type="radio" name="mode" value="known"><span>I know my AHI</span></label></div>
+<div class="ah-row ah-numbers" data-el="countRow">
+<label><span>Apneas</span><input type="text" value="12" data-el="apneas" aria-describedby="ah-error"></label>
+<label><span>Hypopneas</span><input type="text" value="66" data-el="hypopneas" aria-describedby="ah-error"></label>
+<label><span data-el="timeLabel">Time asleep</span><input type="text" value="6h 30m" data-el="time" aria-describedby="ah-error"></label>
+</div>
+<div class="ah-row ah-numbers" data-el="knownRow" hidden>
+<label><span>Events per hour</span><input type="text" inputmode="decimal" value="13" data-el="known" aria-describedby="ah-error"></label>
+</div>
+<div class="ah-row">
+<label><span>Reading from</span><select data-el="source"><option value="lab" selected>Lab sleep study</option><option value="home">Home sleep test</option><option value="cpap">CPAP machine</option></select></label>
+<label><span>Age</span><select data-el="age"><option value="child">Child under 13</option><option value="young">13 to 39</option><option value="mid" selected>40 to 59</option><option value="old">60 and over</option></select></label>
+<label data-el="groupBox"><span>Compare with</span><select data-el="group"><option value="all" selected>Everyone</option><option value="women">Women</option><option value="men">Men</option></select></label>
+<label data-el="beforeBox" hidden><span>AHI before treatment</span><input type="text" inputmode="decimal" placeholder="Optional" data-el="before" aria-describedby="ah-error"></label>
+</div>
+</form>
+<div class="ah-error" id="ah-error" data-el="error" role="alert" hidden></div>
+<div class="ah-result" data-el="result">
+<div class="ah-head" role="status"><div class="ah-num"><b data-el="number">12.0</b> <span data-el="unit">events per hour</span></div><div class="ah-verdict mild" data-el="verdict">Mild range (5 to 14.9)</div></div>
+<div data-el="scale"><svg width="100%" height="122" role="img" aria-label="Scale: Normal from 0, Mild from 5, Moderate from 15, Severe from 30. You are at 12.0. Mild range (5 to 14.9). Middle half of people 40 to 59: 2.9 to 15.9."><rect x="0%" y="30" width="25%" height="28" fill="#33e661" fill-opacity="0.18" stroke="#1c1c1f" stroke-width="2"/><text x="12.5%" y="48.5" fill="#d0d0d3" text-anchor="middle" style="font:400 13px var(--sans)">Normal</text><text x="0%" y="76" fill="#c6c6c9" text-anchor="start" style="font:400 13px var(--sans)">0</text><rect x="25%" y="30" width="25%" height="28" fill="#ffc857" fill-opacity="1" stroke="#1c1c1f" stroke-width="2"/><text x="37.5%" y="48.5" fill="#101012" text-anchor="middle" style="font:600 13px var(--sans)">Mild</text><text x="25%" y="76" fill="#c6c6c9" text-anchor="middle" style="font:400 13px var(--sans)">5</text><rect x="50%" y="30" width="25%" height="28" fill="#ff9a3d" fill-opacity="0.18" stroke="#1c1c1f" stroke-width="2"/><text x="62.5%" y="48.5" fill="#d0d0d3" text-anchor="middle" style="font:400 13px var(--sans)">Moderate</text><text x="50%" y="76" fill="#c6c6c9" text-anchor="middle" style="font:400 13px var(--sans)">15</text><rect x="75%" y="30" width="25%" height="28" fill="#ff6b86" fill-opacity="0.18" stroke="#1c1c1f" stroke-width="2"/><text x="87.5%" y="48.5" fill="#d0d0d3" text-anchor="middle" style="font:400 13px var(--sans)">Severe</text><text x="75%" y="76" fill="#c6c6c9" text-anchor="middle" style="font:400 13px var(--sans)">30</text><text x="100%" y="76" fill="#c6c6c9" text-anchor="end" style="font:400 13px var(--sans)">60+</text><text x="42.5%" y="14" fill="#ffffff" text-anchor="middle" style="font:600 13px var(--sans)">You 12.0</text><svg x="42.5%" y="19" width="1" height="10" overflow="visible"><path d="M-6 0H6L0 9Z" fill="#ffffff"/></svg><line x1="14.5%" y1="92" x2="51.5%" y2="92" stroke="#a9b5ff" stroke-width="2"/><line x1="14.5%" y1="86" x2="14.5%" y2="98" stroke="#a9b5ff" stroke-width="2"/><line x1="51.5%" y1="86" x2="51.5%" y2="98" stroke="#a9b5ff" stroke-width="2"/><circle cx="31.5%" cy="92" r="4.5" fill="#a9b5ff"/><text x="33%" y="116" fill="#a9b5ff" text-anchor="middle" style="font:400 13px var(--sans)">Middle half of people 40 to 59</text></svg></div>
+<div class="ah-compare" data-el="compare">In the middle half of people aged 40 to 59 in a Swiss study of 2,121 adults. The middle half ran from 2.9 to 15.9, with a median of 7.6. Common does not mean harmless.</div>
+<ul class="ah-facts" data-el="facts"><li>About one event every 5 minutes.</li><li>Apneas 1.8 an hour, hypopneas 10.2.</li><li>In 6 h 30 min, under 5 means 32 events or fewer, apneas and hypopneas together; 98 or more is moderate.</li><li>The Swiss study counted hypopneas by the 3% rule. A report that uses the 4% rule shows a lower number.</li></ul>
+<div class="ah-todo" data-el="todo">Go through the report with a doctor. Symptoms and oxygen levels count as well as this number.</div>
+<div class="ah-warn" data-el="warn" hidden></div>
+</div>
+<div class="ah-actions"><button class="btn" type="button" data-el="copyNote">Copy for my doctor</button><button class="btn" type="button" data-el="copyLink">Copy link</button></div>
+<div class="ah-copy" data-el="copyBox" hidden><label for="ah-copy-text">Copying was blocked. Press Ctrl+C or Cmd+C.</label><textarea id="ah-copy-text" rows="6" readonly data-el="copyText"></textarea></div>
+<div class="ah-status" data-el="status" role="status"></div>
+<div class="ah-private">Your numbers stay in your browser.</div>
+</section><style>
+#ahi-calc { padding: clamp(1.1rem, 4vw, 1.8rem); margin: 1.6rem 0 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+#ahi-calc [hidden] { display: none !important; }
+#ahi-calc .ah-form { display: grid; gap: 1rem; min-width: 0; }
+#ahi-calc .ah-opts { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+#ahi-calc .ah-opts label { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0.4em 1em; border-radius: var(--r-btn); background: var(--surface-2); box-shadow: var(--convex); color: var(--text); font-size: 0.95rem; cursor: pointer; }
+#ahi-calc .ah-opts input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#ahi-calc .ah-opts label:has(input:checked) { background: var(--bg); box-shadow: inset 0 0 0 1.5px var(--led); color: #fff; }
+#ahi-calc .ah-opts label:has(input:focus-visible) { outline: 2px solid var(--led); outline-offset: 2px; }
+#ahi-calc .ah-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem; }
+#ahi-calc .ah-row label { display: grid; gap: 0.35rem; align-content: end; min-width: 0; }
+#ahi-calc .ah-row span { font-size: 0.9rem; color: var(--text-2); }
+#ahi-calc .ah-row input, #ahi-calc .ah-row select { width: 100%; min-height: 48px; padding: 0.4em 0.7em; border: 0; border-radius: var(--r-btn); background: var(--bg); color: #fff; font: 500 1rem var(--sans); box-shadow: var(--concave); }
+#ahi-calc .ah-numbers input { font: 600 1.2rem var(--mono); }
+#ahi-calc .ah-row input::placeholder { color: var(--text-3); font-weight: 400; }
+#ahi-calc .ah-row input:focus, #ahi-calc .ah-row select:focus, #ahi-calc textarea:focus { outline: 2px solid var(--led); outline-offset: 1px; }
+#ahi-calc input[aria-invalid="true"] { outline: 2px solid var(--severe); outline-offset: 1px; }
+#ahi-calc .ah-error { color: var(--amber); font-weight: 500; }
+#ahi-calc .ah-result { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; padding-top: 1.2rem; border-top: 1px solid var(--line); line-height: 1.5; }
+#ahi-calc .ah-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.2rem 1.2rem; }
+#ahi-calc .ah-num { color: #fff; font-size: 1.1rem; }
+#ahi-calc .ah-num b { font: 600 clamp(2.6rem, 10vw, 3.4rem)/1 var(--mono); }
+#ahi-calc .ah-verdict { font-size: 1.25rem; font-weight: 600; line-height: 1.3; color: #fff; }
+#ahi-calc .ah-verdict.good { color: var(--led); }
+#ahi-calc .ah-verdict.mild { color: var(--amber); }
+#ahi-calc .ah-verdict.mod { color: #ff9a3d; }
+#ahi-calc .ah-verdict.bad { color: #ff6b86; }
+#ahi-calc svg { display: block; width: 100%; overflow: visible; }
+#ahi-calc .ah-compare { color: #fff; font-weight: 500; }
+#ahi-calc .ah-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+#ahi-calc .ah-facts li { margin: 0; }
+#ahi-calc .ah-todo { font-weight: 600; color: #fff; }
+#ahi-calc .ah-warn { padding: 0.8rem 1rem; border-radius: var(--r-btn); box-shadow: var(--concave); color: var(--amber); font-weight: 500; }
+#ahi-calc .ah-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+#ahi-calc .ah-actions .btn:disabled { opacity: 0.4; cursor: default; transform: none; }
+#ahi-calc .ah-copy { display: grid; gap: 0.5rem; }
+#ahi-calc textarea { width: 100%; padding: 0.75em 0.9em; border: 0; border-radius: var(--r-btn); background: var(--bg); color: var(--text); font: 0.95rem/1.5 var(--mono); box-shadow: var(--concave); }
+#ahi-calc .ah-status { color: var(--led); font-size: 0.95rem; }
+#ahi-calc .ah-status:empty { display: none; }
+#ahi-calc .ah-private { color: var(--text-2); font-size: 0.9rem; }
+@media (max-width: 600px) {
+  #ahi-calc .ah-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #ahi-calc .ah-numbers label:last-child, #ahi-calc .ah-row:not(.ah-numbers) label:first-child { grid-column: 1 / -1; }
+  #ahi-calc .ah-actions .btn { flex: 1 1 130px; padding-inline: 0.8em; }
+}
+#ahi-calc-product { align-items: center; gap: 2rem; margin-top: 3.5rem; }
+#ahi-calc-product h2 { margin: 0 0 0.6em; }
+#ahi-calc-product .phone { max-width: 250px; border-radius: 34px; padding: 8px; }
+#ahi-calc-product .phone img { border-radius: 27px; }
+</style>
+<script>
+(() => {
+  // ---------- logic ----------
+  // from: lower limit of the band. The last number of a scale only sets where its bar ends.
+  const ADULT = [
+    { from: 0, name: 'Normal', range: 'under 5', tone: 'good' },
+    { from: 5, name: 'Mild', range: '5 to 14.9', tone: 'mild' },
+    { from: 15, name: 'Moderate', range: '15 to 29.9', tone: 'mod' },
+    { from: 30, name: 'Severe', range: '30 and over', tone: 'bad' },
+  ];
+  const CHILD = [
+    { from: 0, name: 'Normal', range: 'under 1', tone: 'good' },
+    { from: 1, name: 'Mild', range: '1 to 4.9', tone: 'mild' },
+    { from: 5, name: 'Moderate', range: '5 to 9.9', tone: 'mod' },
+    { from: 10, name: 'Severe', range: '10 and over', tone: 'bad' },
+  ];
+  // Distance from the treatment goal, not a severity of apnea.
+  const CPAP = [
+    { from: 0, name: 'Usual goal', verdict: 'At the usual CPAP goal (under 5)', tone: 'good' },
+    { from: 5, name: 'Above', verdict: 'Above the usual goal of under 5', tone: 'mild' },
+    { from: 10, name: 'Well above', verdict: 'Well above the usual goal of under 5', tone: 'bad' },
+  ];
+  const END = new Map([[ADULT, 60], [CHILD, 20], [CPAP, 20]]);
+  const COLORS = { good: '#33e661', mild: '#ffc857', mod: '#ff9a3d', bad: '#ff6b86' };
+
+  // HypnoLaus, Lancet Respir Med 2015, table 3: [lower quartile, median, upper quartile]
+  const TYPICAL = {
+    mid: { all: [2.9, 7.6, 15.9], women: [1.9, 4.3, 9.3], men: [6.1, 11.7, 21.1] },
+    old: { all: [7.0, 14.3, 27.2], women: [5.5, 10.8, 20.0], men: [9.4, 21.1, 35.6] },
+  };
+  const AGES = { child: 'child under 13', young: '13 to 39', mid: '40 to 59', old: '60 and over' };
+  const STUDY_AGES = { mid: '40 to 59', old: '60 to 85' };
+  const GROUPS = { all: 'people', women: 'women', men: 'men' };
+  const SOURCES = { lab: 'lab sleep study', home: 'home sleep test', cpap: 'CPAP machine' };
+  const CPAP_MEAN = 2.6; // Liu et al., Chest 2017, table 2: first 90 days, 128,385 patients without central apneas
+  const MAX_RATE = 360;  // an event lasts at least 10 seconds
+
+  const round1 = n => Math.round((n + 1e-9) * 10) / 10;
+  const fixed = n => round1(n).toFixed(1);
+  const clean = text => String(text).trim().toLowerCase().replace(/[\u2010-\u2015\u2212]/g, '-');
+
+  // "12", "9+2+1", "1,020", "66 events" -> { value } or { error }
+  function parseCount(text, name) {
+    const s = clean(text).replace(/(\d),(?=\d{3}(\D|$))/g, '$1');
+    if (!s) return { error: 'Enter the number of ' + name + ', or 0 if there were none.' };
+    if (/-\s*\d/.test(s)) return { error: 'The number of ' + name + ' cannot be negative.' };
+    const parts = s.replace(/[a-z]+/g, ' ').split('+').map(p => p.trim());
+    if (!parts.every(p => /^\d+$/.test(p))) return { error: 'Enter ' + name + ' as a whole number, or add up the types, such as 9+2+1.' };
+    return { value: parts.reduce((a, b) => a + Number(b), 0) };
+  }
+
+  // "6h 30m", "6h30", "6:30", "6.5", "6,5", "390 min", "390" -> { value: hours } or { error }
+  function parseHours(text) {
+    const hint = 'Enter the hours, for example 6h 30m.';
+    const s = clean(text).replace(/(\d),(\d)/g, '$1.$2').replace(/\band\b|,/g, ' ');
+    if (!s) return { error: hint };
+    if (/-\s*\d/.test(s)) return { error: 'The time cannot be negative. ' + hint };
+    const N = '(\\d+(?:\\.\\d+)?)';
+    let m;
+    let hours = null;
+    if ((m = /^(\d+):([0-5]\d)(?::[0-5]\d)?\s*(?:h|hrs?|hours?)?$/.exec(s))) hours = Number(m[1]) + Number(m[2]) / 60;
+    else if ((m = new RegExp('^' + N + '\\s*(?:h|hrs?|hours?)\\.?\\s*(?:' + N + '\\s*(?:m|mins?|minutes?)?\\.?)?$').exec(s))) hours = Number(m[1]) + Number(m[2] || 0) / 60;
+    else if ((m = new RegExp('^' + N + '\\s*(?:m|mins?|minutes?)\\.?$').exec(s))) hours = Number(m[1]) / 60;
+    else if ((m = new RegExp('^' + N + '$').exec(s))) hours = Number(m[1]) > 24 ? Number(m[1]) / 60 : Number(m[1]);
+    if (hours === null) return { error: 'That time could not be read. ' + hint };
+    if (hours === 0) return { error: 'The time has to be more than zero. ' + hint };
+    if (hours > 24) return { error: 'That is more than 24 hours. Enter one night, for example 6h 30m.' };
+    return { value: hours };
+  }
+
+  // "13", "0,8", "2.7/hr", "AHI 14.5" -> { value } or { error }
+  function parseAhi(text) {
+    const s = clean(text).replace(/(\d),(\d)/g, '$1.$2');
+    if (!s) return { error: 'Enter your events per hour, for example 13.' };
+    if (/-\s*\d/.test(s) && !/\d\s*-\s*\d/.test(s)) return { error: 'Events per hour cannot be negative.' };
+    const numbers = s.match(/\d*\.?\d+/g) || [];
+    if (numbers.length !== 1 || /[<>]/.test(s)) return { error: 'Enter events per hour as one number, for example 13 or 0.8.' };
+    if (Number(numbers[0]) > MAX_RATE) return { error: 'That is more than ' + MAX_RATE + ' events an hour. Check the number.' };
+    return { value: Number(numbers[0]) };
+  }
+
+  const ahi = (events, hours) => events / hours;
+  const band = (rate, bands) => bands.filter(b => round1(rate) >= b.from).pop();
+
+  // Most events that still print a rate below the limit in this time.
+  function mostUnder(limit, hours) {
+    let n = Math.ceil(limit * hours);
+    while (n > 0 && round1(n / hours) >= limit) n--;
+    return n;
+  }
+
+  function duration(hours) {
+    const total = Math.round(hours * 60);
+    const h = Math.floor(total / 60);
+    const m = total % 60;
+    return [h ? h + ' h' : '', m || !h ? m + ' min' : ''].filter(Boolean).join(' ');
+  }
+
+  function often(rate) {
+    if (!rate) return 'No events recorded.';
+    const minutes = 60 / rate;
+    let every;
+    if (minutes < 0.98) every = Math.round(minutes * 60) + ' seconds';
+    else if (minutes < 1.05) every = 'minute';
+    else if (minutes < 1.95) every = minutes.toFixed(1) + ' minutes';
+    else if (minutes < 59.5) every = Math.round(minutes) + ' minutes';
+    else if (minutes < 60.5) every = 'hour';
+    else if (minutes < 120) every = Math.round(minutes) + ' minutes';
+    else every = Math.round(minutes / 6) / 10 + ' hours';
+    return 'About one event every ' + every + '.';
+  }
+
+  function compare(rate, age, group) {
+    const [low, median, high] = TYPICAL[age][group];
+    const r = round1(rate);
+    const who = GROUPS[group] + ' aged ' + STUDY_AGES[age];
+    const numbers = ' The middle half ran from ' + low.toFixed(1) + ' to ' + high.toFixed(1) + ', with a median of ' + median.toFixed(1) + '.';
+    const place = r < low ? 'Lower than about three quarters of ' : r > high ? 'Higher than about three quarters of ' : 'In the middle half of ';
+    return place + who + ' in a Swiss study of 2,121 adults.' + numbers + (r >= 5 ? ' Common does not mean harmless.' : '');
+  }
+
+  // s: { rate, apneas, hypopneas, hours, source, age, group, before }; counts and hours are missing for a known AHI.
+  function report(s) {
+    const cpap = s.source === 'cpap';
+    const child = s.age === 'child';
+    const bands = cpap ? (child ? null : CPAP) : child ? CHILD : ADULT;
+    const b = bands && band(s.rate, bands);
+    const typical = !cpap && TYPICAL[s.age] ? TYPICAL[s.age][s.group] : null;
+    const index = s.source === 'home' ? 'REI' : 'AHI';
+    const facts = [often(s.rate)];
+    if (s.hours) {
+      if (s.apneas || s.hypopneas) facts.push('Apneas ' + fixed(s.apneas / s.hours) + ' an hour, hypopneas ' + fixed(s.hypopneas / s.hours) + '.');
+      if (bands) {
+        const n = mostUnder(bands[1].from, s.hours);
+        facts.push('In ' + duration(s.hours) + ', under ' + bands[1].from + ' means ' + (n ? n + (n === 1 ? ' event' : ' events') + ' or fewer' : 'no events') + ', apneas and hypopneas together' + (cpap ? '.' : '; ' + (mostUnder(bands[2].from, s.hours) + 1) + ' or more is moderate.'));
+      }
+      if (s.hours < 2) facts.push('A rate from under 2 hours is not reliable.');
+    } else if (s.rate) {
+      facts.push('In 8 hours that adds up to about ' + Math.max(1, Math.round(s.rate * 8)) + (Math.round(s.rate * 8) > 1 ? ' events.' : ' event.'));
+    }
+    if (s.source === 'home') facts.push('Recording time can be longer than sleep, so a home test can read lower than a lab study.');
+    if (typical) facts.push('The Swiss study counted hypopneas by the 3% rule. A report that uses the 4% rule shows a lower number.');
+
+    let compared = '';
+    if (typical) compared = compare(s.rate, s.age, s.group);
+    if (cpap && !child) {
+      const r = round1(s.rate);
+      compared = (Math.abs(r - CPAP_MEAN) <= 0.3 ? 'Close to' : r < CPAP_MEAN ? 'Lower than' : 'Higher than') + ' the average of ' + CPAP_MEAN + ' among 128,385 people in their first 90 days on CPAP, none with central sleep apnea.';
+    }
+    if (cpap && s.before) {
+      const cut = Math.round((1 - s.rate / s.before) * 100);
+      facts.unshift(cut > 0 ? 'Down ' + cut + '% from ' + fixed(s.before) + ' before treatment.' : cut < 0 ? 'Higher than the ' + fixed(s.before) + ' before treatment.' : 'About the same as before treatment.');
+    }
+
+    let todo;
+    if (cpap && child) todo = 'Show this number to that doctor, and do not change the pressure yourself.';
+    else if (cpap) todo = {
+      good: 'Your provider may set a different goal for you.',
+      mild: 'Tell your provider if it stays here or rises suddenly.',
+      bad: 'Contact your CPAP provider. Keep using the machine and do not change the pressure yourself.',
+    }[b.tone];
+    else if (child) todo = {
+      good: 'If your child snores most nights or stops breathing in sleep, tell the doctor anyway.',
+      mild: 'For a child, 1 or more is enough for a diagnosis. Take the report to the doctor.',
+      mod: 'Take the report to your child\'s doctor and ask about treatment.',
+      bad: 'See your child\'s doctor soon.',
+    }[b.tone];
+    else todo = {
+      good: 'If you still gasp at night or feel sleepy by day, take the report to a doctor.',
+      mild: 'Go through the report with a doctor. Symptoms and oxygen levels count as well as this number.',
+      mod: 'Make an appointment with a doctor to talk about treatment.',
+      bad: 'See a doctor soon.',
+    }[b.tone];
+
+    const verdict = !bands ? 'The goal is set by your child\'s sleep doctor' : b.verdict || b.name + ' range (' + b.range + ')';
+    return {
+      number: fixed(s.rate),
+      unit: (s.source === 'home' ? 'REI, ' : '') + 'events per hour',
+      verdict,
+      tone: b ? b.tone : '',
+      scale: bands ? svg(s.rate, bands, typical, typical && 'Middle half of ' + GROUPS[s.group] + ' ' + STUDY_AGES[s.age], verdict) : '',
+      compare: compared,
+      facts,
+      todo,
+      warn: !child && b && (b.tone === 'bad' || b.tone === 'mod') ? 'Do not drive while drowsy.' : '',
+      note: [
+        index + (cpap ? ' on CPAP' : '') + ': ' + fixed(s.rate) + ' events per hour',
+        'Reading from: ' + SOURCES[s.source],
+        s.hours ? 'Apneas ' + s.apneas + ', hypopneas ' + s.hypopneas + ', ' + (s.source === 'home' ? 'recording time ' : cpap ? 'time on CPAP ' : 'time asleep ') + duration(s.hours) : '',
+        cpap && s.before ? 'AHI before treatment: ' + fixed(s.before) : '',
+        verdict + (cpap ? '' : child ? ', pediatric scale' : ', adult scale'),
+        'Age: ' + AGES[s.age],
+      ].filter(Boolean).join('\n'),
+    };
+  }
+
+  // Equal-width bands; positions in percent, so the text keeps its size on a phone.
+  function svg(rate, bands, typical, label, verdict) {
+    const step = 100 / bands.length;
+    const stops = [...bands.map(b => b.from), END.get(bands)];
+    const at = v => {
+      const i = Math.max(0, bands.filter(b => v >= b.from).length - 1);
+      return Math.round(Math.min(100, (i + Math.min(1, (v - stops[i]) / (stops[i + 1] - stops[i]))) * step) * 10) / 10;
+    };
+    const text = (x, y, value, fill, anchor, weight) => '<text x="' + x + '%" y="' + y + '" fill="' + fill + '" text-anchor="' + anchor + '" style="font:' + (weight || 400) + ' 13px var(--sans)">' + value + '</text>';
+    const now = band(rate, bands);
+    const x = at(round1(rate));
+    const out = [];
+    bands.forEach((b, i) => {
+      const left = Math.round(i * step * 10) / 10;
+      const on = b === now;
+      out.push('<rect x="' + left + '%" y="30" width="' + Math.round(step * 10) / 10 + '%" height="28" fill="' + COLORS[b.tone] + '" fill-opacity="' + (on ? 1 : 0.18) + '" stroke="#1c1c1f" stroke-width="2"/>');
+      out.push(text(Math.round((i + 0.5) * step * 10) / 10, 48.5, b.name, on ? '#101012' : '#d0d0d3', 'middle', on ? 600 : 400));
+      out.push(text(left, 76, b.from, '#c6c6c9', i ? 'middle' : 'start'));
+    });
+    out.push(text(100, 76, END.get(bands) + '+', '#c6c6c9', 'end'));
+    out.push(text(x, 14, 'You ' + fixed(rate), '#ffffff', x < 12 ? 'start' : x > 88 ? 'end' : 'middle', 600));
+    out.push('<svg x="' + x + '%" y="19" width="1" height="10" overflow="visible"><path d="M-6 0H6L0 9Z" fill="#ffffff"/></svg>');
+    if (typical) {
+      const [a, m, z] = typical.map(at);
+      const mid = Math.round((a + z) * 5) / 10;
+      const line = (x1, y1, x2, y2) => '<line x1="' + x1 + '%" y1="' + y1 + '" x2="' + x2 + '%" y2="' + y2 + '" stroke="#a9b5ff" stroke-width="2"/>';
+      out.push(line(a, 92, z, 92), line(a, 86, a, 98), line(z, 86, z, 98));
+      out.push('<circle cx="' + m + '%" cy="92" r="4.5" fill="#a9b5ff"/>');
+      out.push(text(mid < 32 ? a : mid, 116, label, '#a9b5ff', mid < 32 ? 'start' : 'middle'));
+    }
+    if (bands === CPAP) {
+      const goal = Math.round(step * 10) / 10;
+      const mean = at(CPAP_MEAN);
+      out.push('<line x1="' + goal + '%" y1="24" x2="' + goal + '%" y2="63" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 3"/>');
+      out.push('<circle cx="' + mean + '%" cy="92" r="4.5" fill="#a9b5ff"/>');
+      out.push(text(mean, 116, 'Average on CPAP ' + CPAP_MEAN, '#a9b5ff', 'start'));
+    }
+    const h = typical || bands === CPAP ? 122 : 82;
+    const about = 'Scale: ' + bands.map(b => b.name + ' from ' + b.from).join(', ') + '. You are at ' + fixed(rate) + '. ' + verdict + '.' + (typical ? ' ' + label + ': ' + typical[0].toFixed(1) + ' to ' + typical[2].toFixed(1) + '.' : '');
+    return '<svg width="100%" height="' + h + '" role="img" aria-label="' + about + '">' + out.join('') + '</svg>';
+  }
+
+  // f: the raw text of every field -> { report } or { error, field }
+  function calculate(f) {
+    const s = { source: f.source, age: f.age, group: f.group };
+    if (f.mode === 'known') {
+      const known = parseAhi(f.known);
+      if (known.error) return { error: known.error, field: 'known' };
+      s.rate = known.value;
+    } else {
+      const a = parseCount(f.apneas, 'apneas');
+      if (a.error) return { error: a.error, field: 'apneas' };
+      const h = parseCount(f.hypopneas, 'hypopneas');
+      if (h.error) return { error: h.error, field: 'hypopneas' };
+      const t = parseHours(f.time);
+      if (t.error) return { error: t.error, field: 'time' };
+      Object.assign(s, { apneas: a.value, hypopneas: h.value, hours: t.value, rate: ahi(a.value + h.value, t.value) });
+      if (s.rate > MAX_RATE) return { error: 'That is more than ' + MAX_RATE + ' events an hour. Check the counts and the time.', field: 'time' };
+    }
+    if (f.source === 'cpap' && f.before.trim()) {
+      const before = parseAhi(f.before);
+      if (before.error) return { error: 'AHI before treatment: enter one number, for example 42, or leave it empty.', field: 'before' };
+      s.before = before.value;
+    }
+    return { report: report(s) };
+  }
+
+  // ---------- page ----------
+  const root = document.getElementById('ahi-calc');
+  const el = Object.fromEntries([...root.querySelectorAll('[data-el]')].map(n => [n.dataset.el, n]));
+  const FIELDS = ['apneas', 'hypopneas', 'time', 'known', 'source', 'age', 'group', 'before'];
+  const INPUTS = ['apneas', 'hypopneas', 'time', 'known', 'before'];
+  let current = null;
+
+  const values = () => ({ mode: el.form.elements.mode.value, ...Object.fromEntries(FIELDS.map(k => [k, el[k].value])) });
+  const put = (node, value) => { if (node.textContent !== value) node.textContent = value; };
+
+  function render() {
+    const f = values();
+    const known = f.mode === 'known';
+    const cpap = f.source === 'cpap';
+    el.countRow.hidden = known;
+    el.knownRow.hidden = !known;
+    el.beforeBox.hidden = !cpap;
+    el.groupBox.hidden = cpap || !TYPICAL[f.age];
+    put(el.timeLabel, f.source === 'home' ? 'Recording time' : cpap ? 'Time on CPAP' : 'Time asleep');
+    const { report: r, error, field } = calculate(f);
+    current = r || null;
+    put(el.error, error || '');
+    el.error.hidden = !error;
+    INPUTS.forEach(k => el[k].setAttribute('aria-invalid', String(k === field)));
+    el.result.hidden = !r;
+    el.copyNote.disabled = el.copyLink.disabled = !r;
+    el.copyBox.hidden = true;
+    put(el.status, '');
+    if (!r) return;
+    ['number', 'unit', 'verdict', 'compare', 'todo', 'warn'].forEach(k => put(el[k], r[k]));
+    el.verdict.className = 'ah-verdict ' + r.tone;
+    el.compare.hidden = !r.compare;
+    el.warn.hidden = !r.warn;
+    el.scale.hidden = !r.scale;
+    el.scale.innerHTML = r.scale;
+    el.facts.replaceChildren(...r.facts.map(t => Object.assign(document.createElement('li'), { textContent: t })));
+  }
+
+  async function copy(text, done) {
+    el.copyBox.hidden = true;
+    put(el.status, '');
+    try {
+      await navigator.clipboard.writeText(text);
+      put(el.status, done);
+    } catch {
+      el.copyText.value = text;
+      el.copyBox.hidden = false;
+      el.copyText.focus();
+      el.copyText.select();
+    }
+  }
+
+  // The numbers travel after #, which browsers never send to a server.
+  function link() {
+    const f = values();
+    const used = ['source', 'age', ...(f.mode === 'known' ? ['known'] : ['apneas', 'hypopneas', 'time'])];
+    if (!el.groupBox.hidden) used.push('group');
+    if (f.source === 'cpap' && f.before.trim()) used.push('before');
+    return location.origin + location.pathname + '#' + new URLSearchParams([['mode', f.mode], ...used.map(k => [k, f[k].trim()])]);
+  }
+
+  function restore() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    if (!['count', 'known'].includes(p.get('mode'))) return;
+    el.form.reset();
+    el.form.elements.mode.value = p.get('mode');
+    FIELDS.forEach(k => {
+      if (!p.has(k)) return;
+      if (el[k].options && ![...el[k].options].some(o => o.value === p.get(k))) return;
+      el[k].value = p.get(k);
+    });
+    history.replaceState(null, '', location.pathname + location.search);
+  }
+
+  el.form.addEventListener('input', render);
+  el.form.addEventListener('submit', e => { e.preventDefault(); document.activeElement.blur(); });
+  el.copyNote.addEventListener('click', () => copy(current.note, 'Copied'));
+  el.copyLink.addEventListener('click', () => copy(link(), 'Copied. The link contains your numbers.'));
+  window.addEventListener('hashchange', () => { restore(); render(); });
+  restore();
+  render();
+})();
+</script><section id="ahi-calc-product" class="grid grid-2">
+<div><h2>Hear the nights between tests</h2><p>Snorly is a snore recorder for iPhone. It keeps your snoring as clips and shows on a timeline when it was light, moderate or severe. It does not measure AHI.</p><a class="btn btn-led" href="/">See Snorly</a></div>
+<div class="phone"><img src="/assets/img/screens/history-540.webp" width="540" height="1174" alt="Snorly history screen with a night score of 92, 2 hours 15 minutes of snoring and a loudness timeline from 9 PM to 5 AM" loading="lazy" decoding="async"></div>
+</section><h2>AHI normal range and severity</h2>
+<div class="scroll-x"><table>
+<thead>
+<tr>
+<th>Range</th>
+<th>Adults, events per hour</th>
+<th>Children, events per hour</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Normal</td>
+<td>Under 5</td>
+<td>Under 1</td>
+</tr>
+<tr>
+<td>Mild</td>
+<td>5 to 14.9</td>
+<td>1 to 4.9</td>
+</tr>
+<tr>
+<td>Moderate</td>
+<td>15 to 29.9</td>
+<td>5 to 9.9</td>
+</tr>
+<tr>
+<td>Severe</td>
+<td>30 and over</td>
+<td>10 and over</td>
+</tr>
+</tbody></table></div>
+<p>A provider <a href="https://my.clevelandclinic.org/health/articles/apnea-hypopnea-index-ahi">may use the adult scale for teenagers</a>.</p>
+<h3>Typical AHI by age and sex</h3>
+<div class="scroll-x"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Median</th>
+<th>Middle half</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Women 40 to 59</td>
+<td>4.3</td>
+<td>1.9 to 9.3</td>
+</tr>
+<tr>
+<td>Men 40 to 59</td>
+<td>11.7</td>
+<td>6.1 to 21.1</td>
+</tr>
+<tr>
+<td>Women 60 to 85</td>
+<td>10.8</td>
+<td>5.5 to 20.0</td>
+</tr>
+<tr>
+<td>Men 60 to 85</td>
+<td>21.1</td>
+<td>9.4 to 35.6</td>
+</tr>
+</tbody></table></div>
+<p>Measured in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4404207/">2,121 adults from the general population of Lausanne, Switzerland</a>.</p>
+<h2>Events per hour on CPAP: what is normal?</h2>
+<p>The <a href="https://my.clevelandclinic.org/health/articles/apnea-hypopnea-index-ahi">usual goal for adults</a> is fewer than 5 events per hour. Your provider may set a different one.</p>
+<div class="scroll-x"><table>
+<thead>
+<tr>
+<th>CPAP reading</th>
+<th>Events in 8 hours</th>
+<th>Against the goal of under 5</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0.1</td>
+<td>About 1</td>
+<td>Under the goal</td>
+</tr>
+<tr>
+<td>0.8</td>
+<td>About 6</td>
+<td>Under the goal</td>
+</tr>
+<tr>
+<td>0.9</td>
+<td>About 7</td>
+<td>Under the goal</td>
+</tr>
+<tr>
+<td>2.7</td>
+<td>About 22</td>
+<td>Under the goal, close to the 2.6 average</td>
+</tr>
+<tr>
+<td>11</td>
+<td>88</td>
+<td>More than twice the goal: contact your provider</td>
+</tr>
+<tr>
+<td>13</td>
+<td>104</td>
+<td>More than twice the goal: contact your provider</td>
+</tr>
+<tr>
+<td>20</td>
+<td>160</td>
+<td>Four times the goal: contact your provider</td>
+</tr>
+</tbody></table></div>
+<p>The average comes from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6026232/">a 2017 study of CPAP records</a>.</p>
+<h2>How is AHI calculated?</h2>
+<p><strong>AHI = (apneas + hypopneas) ÷ hours of sleep</strong></p>
+<p>With 12 apneas and 66 hypopneas in 6.5 hours: 78 ÷ 6.5 = 12 events per hour.</p>
+<p>An apnea is a pause in breathing of at least 10 seconds. A hypopnea is a stretch of shallow breathing with a drop in blood oxygen or a brief awakening. A home test often divides by recording time instead of sleep, and that result is called the respiratory event index (REI).</p>
+<h2>Questions</h2>
+<h3>What AHI requires CPAP?</h3>
+<p>No number decides it alone; a doctor also weighs your symptoms and health. <a href="https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?NCDId=226">Medicare covers a 12-week trial</a> at 15 or more events per hour. From 5 to 14 it also asks for daytime sleepiness, impaired thinking, a mood disorder or insomnia, or for high blood pressure, ischemic heart disease or a past stroke.</p>
+<h3>Why can the 3% and 4% AHI differ?</h3>
+<p>The rules count hypopneas differently. The American Academy of Sleep Medicine <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9059596/">recommends counting one</a> when oxygen falls by 3% or the sleeper briefly wakes. Medicare requires a 4% fall, so the same night gives a lower number. Ask which rule your report used before you compare two tests.</p>
+<h3>What is the obstructive apnea index?</h3>
+<p>Only the obstructive apneas divided by hours of sleep. It leaves out hypopneas and central apneas, so it is never higher than the AHI from the same night.</p>
+<h3>Is an AHI over 60 worse than 30?</h3>
+<p>It means at least twice as many interruptions, one a minute or more. Both are in the severe range, which has no upper limit. See a doctor soon with either.</p>
+<h3>Why does my CPAP AHI change from night to night?</h3>
+<p><a href="https://www.resmed.com/en-us/sleep-health/blog/why-does-my-apnea-hypopnea-index-ahi-change/">Some variation is normal</a>. A leaking mask, an open mouth, alcohol and some medicines can raise it. Report a sudden rise that lasts days or weeks to your provider.</p>
+<h3>Is CPAP AHI the same as a sleep study AHI?</h3>
+<p>No. The machine estimates events from airflow, and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5447296/">makers define them differently</a>. Very high or very low readings still mean something, so use it to follow your treatment.</p>
+<h2>Read next</h2>
+<ul class="card-list">
+<li><a class="card" href="/blog/snoring-with-cpap/"><b>Snoring with CPAP</b><span>Common causes and what to bring your provider.</span></a></li>
+<li><a class="card" href="/do-i-need-a-sleep-study/"><b>Do I need a sleep study?</b><span>No AHI yet? See which test to ask for.</span></a></li>
+<li><a class="card" href="/sleep-apnea-test-online/"><b>Sleep apnea test online</b><span>Your risk score from age, build and symptoms.</span></a></li>
+</ul><div class="cta-card"><img src="/assets/img/app-icon-256.webp" width="64" height="64" alt="Snorly app icon" loading="lazy"><p><b>Hear your own snoring tonight</b>Snorly records only when it hears snoring and plays it back in the morning. Free, no account, no night limit.</p><a class="btn btn-led" href="https://apps.apple.com/app/apple-store/id6743162754?pt=123192429&ct=page&mt=8" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.8C6.1 6.9 4.5 7.9 3.6 9.5c-1.9 3.3-.5 8.1 1.4 10.8.9 1.3 2 2.8 3.4 2.7 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9c1.5 0 2.4-1.3 3.3-2.6 1-1.5 1.5-3 1.5-3.1-.1 0-2.8-1.1-2.8-4.7zM14 5.2c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>Download on the App Store</a></div>
+<h2>Sources</h2>
+<ul>
+<li>Cleveland Clinic&#39;s guide to the <a href="https://my.clevelandclinic.org/health/articles/apnea-hypopnea-index-ahi">apnea-hypopnea index (AHI)</a> gives the adult and child ranges.</li>
+<li>Heinzer R et al., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4404207/">Prevalence of sleep-disordered breathing in the general population: the HypnoLaus study</a>, Lancet Respir Med 2015;3(4):310-318.</li>
+<li>Liu D et al., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6026232/">Trajectories of emergent central sleep apnea during CPAP therapy</a>, Chest 2017;152(4):751-760.</li>
+<li>Centers for Medicare &amp; Medicaid Services, <a href="https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?NCDId=226">NCD 240.4 on CPAP therapy for obstructive sleep apnea</a>, in effect since March 2008.</li>
+<li>Berry RB et al., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9059596/">A transition to the AASM-recommended hypopnea definition in adults</a>, J Clin Sleep Med 2022;18(5):1419-1425.</li>
+<li>Schwab RJ et al., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5447296/">CPAP adherence tracking systems: an official ATS statement</a>, Am J Respir Crit Care Med 2013;188(5):613-620.</li>
+<li>Resmed explains <a href="https://www.resmed.com/en-us/sleep-health/blog/why-does-my-apnea-hypopnea-index-ahi-change/">why your AHI changes from night to night</a> and when to report a rise.</li>
+<li>Resmed Australia covers <a href="https://www.resmed.com.au/knowledge-hub/myair-what-does-events-per-hour-mean">what events per hour mean on myAir</a> and the goal of fewer than 5.</li>
+</ul>
+<p class="disclaimer">Snorly is a snore recorder and tracker, not a medical device. It does not diagnose sleep apnea or any other condition. If you notice pauses in breathing, gasping or daytime sleepiness, talk to a doctor.</p></div>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div><a class="logo" href="/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2"/></filter>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#1c1c1f"/>
+  <g stroke-width="3.2" stroke-linecap="round" fill="none">
+    <g filter="url(#g)" opacity=".7">
+      <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e"/>
+      <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000"/>
+      <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661"/>
+    </g>
+    <path d="M32 6 A26 26 0 0 1 58 32" stroke="#ff3a5e" stroke-dasharray="3 3.1"/>
+    <path d="M58 32 A26 26 0 0 1 32 58" stroke="#ffb000" stroke-dasharray="3 3.1"/>
+    <path d="M32 58 A26 26 0 0 1 6 32" stroke="#33e661" stroke-dasharray="3 3.1"/>
+    <path d="M6 32 A26 26 0 0 1 32 6" stroke="#2a3a2e" stroke-dasharray="3 3.1"/>
+  </g>
+  <circle cx="32" cy="32" r="7" fill="#ff3a3a"/>
+  <circle cx="32" cy="32" r="9" fill="#ff3a3a" opacity=".35" filter="url(#g)"/>
+</svg>
+<span>Snorly</span></a><p class="small" style="margin-top:.8rem;max-width:34ch">Snore recorder for iPhone. Snore Tracker &amp; Recorder App.</p>
+<p><a class="btn" href="https://apps.apple.com/app/apple-store/id6743162754?pt=123192429&ct=page&mt=8" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.8C6.1 6.9 4.5 7.9 3.6 9.5c-1.9 3.3-.5 8.1 1.4 10.8.9 1.3 2 2.8 3.4 2.7 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9c1.5 0 2.4-1.3 3.3-2.6 1-1.5 1.5-3 1.5-3.1-.1 0-2.8-1.1-2.8-4.7zM14 5.2c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a></p></div>
+<div><p class="foot-h">Learn</p><ul><li><a href="/blog/how-to-stop-snoring/">How to stop snoring: 9 fixes ranked by evidence</a></li><li><a href="/blog/how-to-know-if-you-snore/">How to tell if you snore when you sleep alone</a></li><li><a href="/blog/why-do-i-snore/">Why do I snore? Find your cause in 5 nights</a></li><li><a href="/blog/snoring-vs-sleep-apnea/">Snoring vs Sleep Apnea: The Difference on a Recording</a></li><li><a href="/blog/how-to-record-yourself-snoring/">How to Record Yourself Snoring on iPhone: Memos vs App</a></li><li><a href="/blog/">Blog</a></li></ul></div>
+<div><p class="foot-h">Product</p><ul><li><a href="/snore-score/">Snore Score</a></li><li><a href="/vs/snorelab/">vs SnoreLab</a></li><li><a href="/free-snoring-app/">Free plan</a></li><li><a href="/snore-detection-app/">Snore detection</a></li><li><a href="/snoring-statistics/">Snoring statistics</a></li><li><a href="/support/">Support</a></li><li><a href="/author/mikhail-manev/">About the author</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="https://pressurepal.app/" rel="noopener">More apps</a></li></ul></div>
+<div class="legal"><p>Snorly is a snore recorder and tracker, not a medical device. It does not diagnose sleep apnea or any other condition. If you notice pauses in breathing, gasping or daytime sleepiness, talk to a doctor.</p><p>© 2026 Snorly · <a href="https://builtfor.app/">BuiltFor</a> · <a href="mailto:hello@builtfor.app">hello@builtfor.app</a></p></div>
+</div></footer>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b334486ee597442d98d67a2e1adf7fd2"}'></script>
+</body>
+</html>
